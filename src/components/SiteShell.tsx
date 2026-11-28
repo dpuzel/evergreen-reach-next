@@ -5,7 +5,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
     <>
       <Navbar />
-      {children}
+      <div className="pt-[env(safe-area-inset-top,0px)]">{children}</div>
       <Footer />
     </>
   );

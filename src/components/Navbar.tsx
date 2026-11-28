@@ -38,12 +38,17 @@ export function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 border-b transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 border-b pt-[env(safe-area-inset-top,0px)] transition-all duration-300 ${
         navSolid
           ? "border-sage/10 bg-[#07150F] shadow-[0_8px_32px_-8px_rgba(0,0,0,0.5)]"
           : "border-transparent bg-transparent"
       }`}
     >
+      {/* Fills the iOS island / overscroll gap so page text cannot slide above the bar. */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-0 z-0 h-[calc(env(safe-area-inset-top,0px)+50vh)] -translate-y-[50vh] bg-[#07150F]"
+      />
       <div className="relative z-50 mx-auto max-w-6xl px-5 sm:px-6">
         <div className="flex h-[4.5rem] items-center justify-between">
           <Link
@@ -133,8 +138,8 @@ export function Navbar() {
           aria-modal="true"
           aria-label="Mobile navigation"
         >
-          {/* Spacer matching navbar height */}
-          <div className="h-[4.5rem] shrink-0 border-b border-sage/10" />
+          {/* Spacer matching navbar height, including the iOS safe area */}
+          <div className="h-[calc(4.5rem+env(safe-area-inset-top,0px))] shrink-0 border-b border-sage/10" />
 
           <div className="flex flex-1 flex-col gap-1 overflow-y-auto px-6 py-6">
             {navLinks.map((link) => {
