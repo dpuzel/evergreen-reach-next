@@ -5,7 +5,7 @@ import { PorchSheet } from "@/components/PorchSheet";
 import { PrintButton } from "@/components/PrintButton";
 import { SiteShell } from "@/components/SiteShell";
 import { getPorchReport, getPorchReports } from "@/lib/porch";
-import { site } from "@/lib/site";
+import { shareImage, shareOpenGraphImages, site } from "@/lib/site";
 
 type PorchPageProps = {
   params: Promise<{ slug: string }>;
@@ -38,6 +38,13 @@ export async function generateMetadata({
       description: report.headline,
       url: `${site.url}/porch/${report.slug}`,
       type: "article",
+      images: shareOpenGraphImages,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: report.headline,
+      images: [shareImage.path],
     },
   };
 }

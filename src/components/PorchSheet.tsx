@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { IconMail, IconPhone } from "@/components/Icons";
 import { PorchLamps } from "@/components/PorchLamps";
 import { site } from "@/lib/site";
 import {
@@ -63,13 +64,40 @@ export function PorchSheet({
           </p>
         )}
 
+        <p className="font-display mt-8 mb-3 text-xl leading-snug text-cream sm:text-2xl">
+          {report.headline || "Six lamps. Plain English. One next move each."}
+        </p>
+        {!report.demo ? (
+          <div className="no-print mt-1">
+            <p className="mb-5 max-w-xl text-sm leading-relaxed text-sage">
+              This page is yours to keep. No contract attached. Reply when you
+              have a minute, or call us.
+            </p>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <a
+                href={`mailto:${site.email}`}
+                className="btn-primary"
+                aria-label="Email Evergreen Reach"
+              >
+                Reply
+                <IconMail />
+              </a>
+              <a
+                href={site.phoneHref}
+                className="btn-ghost"
+                aria-label="Call Evergreen Reach"
+              >
+                Call
+                <IconPhone />
+              </a>
+            </div>
+          </div>
+        ) : null}
+
         <div className="my-8">
           <PorchLamps signals={report.signals} />
         </div>
 
-        <p className="font-display mb-3 text-xl leading-snug text-cream sm:text-2xl">
-          {report.headline || "Six lamps. Plain English. One next move each."}
-        </p>
         <p className="max-w-xl text-[1.0625rem] leading-relaxed text-cream-dim">
           {report.summary}
         </p>
