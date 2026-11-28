@@ -62,6 +62,8 @@
 html {
   scroll-behavior: smooth;
   background-color: var(--color-forest-950);
+  overflow-x: clip;
+  overscroll-behavior-y: none;
 }
 
 body {
@@ -70,7 +72,52 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overscroll-behavior-y: none;
+}
+
+/* iOS Safari: pin the bar to the visual viewport and fill the island gap
+   from inside the viewport. Overflow above a position:fixed bar is clipped. */
+.site-nav {
+  position: fixed;
+  top: var(--vv-top, 0px);
+  right: 0;
+  left: 0;
+  z-index: 50;
+  padding-top: constant(safe-area-inset-top);
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.site-nav-veil {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 49;
+  height: var(--vv-top, 0px);
+  pointer-events: none;
+  background-color: #07150f;
+}
+
+.site-nav-drawer-spacer {
+  height: calc(4.5rem + constant(safe-area-inset-top));
+  height: calc(4.5rem + env(safe-area-inset-top, 0px));
+}
+
+.site-main {
+  padding-top: constant(safe-area-inset-top);
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@media (max-width: 1023px) {
+  .site-nav {
+    background-color: #07150f;
+    border-bottom-color: rgba(168, 181, 162, 0.1);
+    box-shadow: 0 8px 32px -8px rgba(0, 0, 0, 0.5);
+  }
+
+  .site-nav-veil {
+    box-shadow: 0 -50vh 0 50vh #07150f;
+  }
 }
 
 /* Subtle forest grain */
@@ -499,7 +546,8 @@ textarea:focus-visible {
 @media print {
   nav,
   footer,
-  .no-print {
+  .no-print,
+  .site-nav-veil {
     display: none !important;
   }
 
