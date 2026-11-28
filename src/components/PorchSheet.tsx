@@ -31,37 +31,38 @@ export function PorchSheet({
       <div className="porch-ruled pointer-events-none absolute inset-0" aria-hidden />
 
       <header className="relative">
-        <p className="eyebrow mb-4">
-          {report.demo
-            ? "Front Porch Report · SAMPLE"
-            : "Front Porch Report"}
-        </p>
-        {!report.demo ? (
-          <div className="no-print mb-8">
-            <p className="mb-3 max-w-xl text-sm leading-relaxed text-sage">
-              This page is yours to keep. No contract attached. Reply when you
-              have a minute, or call us.
-            </p>
-            <div className="flex flex-row flex-wrap gap-2">
-              <a
-                href={`mailto:${site.email}`}
-                className="btn-primary !px-3.5 !py-1.5 !text-sm"
-                aria-label="Email Evergreen Reach"
-              >
-                Reply
-                <IconMail />
-              </a>
-              <a
-                href={site.phoneHref}
-                className="btn-ghost !px-3.5 !py-1.5 !text-sm"
-                aria-label="Call Evergreen Reach"
-              >
-                Call
-                <IconPhone />
-              </a>
+        {report.demo ? (
+          <p className="eyebrow mb-4">Front Porch Report · SAMPLE</p>
+        ) : (
+          <>
+            <p className="eyebrow mb-4 hidden print:block">Front Porch Report</p>
+            <div className="no-print relative -mx-5 -mt-8 mb-8 border-b border-sage/15 bg-cream/[0.035] px-5 pb-6 pt-6 sm:-mx-10 sm:-mt-12 sm:px-10 sm:pt-8">
+              <p className="eyebrow mb-3">Front Porch Report</p>
+              <p className="mb-3 max-w-xl text-sm leading-relaxed text-sage">
+                This page is yours to keep. No contract attached. Reply when you
+                have a minute, or call us.
+              </p>
+              <div className="flex flex-row flex-wrap gap-2">
+                <a
+                  href={`mailto:${site.email}`}
+                  className="btn-primary !px-3.5 !py-1.5 !text-sm"
+                  aria-label="Email Evergreen Reach"
+                >
+                  Reply
+                  <IconMail />
+                </a>
+                <a
+                  href={site.phoneHref}
+                  className="btn-ghost !px-3.5 !py-1.5 !text-sm"
+                  aria-label="Call Evergreen Reach"
+                >
+                  Call
+                  <IconPhone />
+                </a>
+              </div>
             </div>
-          </div>
-        ) : null}
+          </>
+        )}
         <TitleTag className="font-display mb-3 text-3xl font-semibold tracking-tight text-cream sm:text-4xl">
           {report.business || "Unnamed shop"}
         </TitleTag>
