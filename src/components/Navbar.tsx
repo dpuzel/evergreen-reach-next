@@ -14,14 +14,6 @@ function linkIsCurrent(href: string, pathname: string) {
   return false;
 }
 
-function syncVisualViewportTop() {
-  const offset = window.visualViewport?.offsetTop ?? 0;
-  document.documentElement.style.setProperty(
-    "--vv-top",
-    `${Math.max(0, Math.round(offset))}px`,
-  );
-}
-
 export function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -36,28 +28,6 @@ export function Navbar() {
   }, []);
 
   useEffect(() => {
-    const vv = window.visualViewport;
-    let frame = 0;
-    const onChange = () => {
-      if (frame) return;
-      frame = window.requestAnimationFrame(() => {
-        frame = 0;
-        syncVisualViewportTop();
-      });
-    };
-    syncVisualViewportTop();
-    vv?.addEventListener("resize", onChange);
-    vv?.addEventListener("scroll", onChange);
-    window.addEventListener("scroll", onChange, { passive: true });
-    return () => {
-      if (frame) window.cancelAnimationFrame(frame);
-      vv?.removeEventListener("resize", onChange);
-      vv?.removeEventListener("scroll", onChange);
-      window.removeEventListener("scroll", onChange);
-    };
-  }, []);
-
-  useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
@@ -67,15 +37,13 @@ export function Navbar() {
   const navSolid = scrolled || open || !onHome;
 
   return (
-    <>
-      <div className="site-nav-veil" aria-hidden />
-      <nav
-        className={`site-nav border-b transition-colors duration-300 ${
-          navSolid
-            ? "border-sage/10 bg-[#07150F] shadow-[0_8px_32px_-8px_rgba(0,0,0,0.5)]"
-            : "border-transparent bg-transparent"
-        }`}
-      >
+    <nav
+      className={`site-nav border-b transition-colors duration-300 ${
+        navSolid
+          ? "border-sage/10 bg-[#07150F] shadow-[0_8px_32px_-8px_rgba(0,0,0,0.5)]"
+          : "border-transparent bg-transparent"
+      }`}
+    >
         <div className="relative z-50 mx-auto max-w-6xl px-5 sm:px-6">
           <div className="flex h-[4.5rem] items-center justify-between">
             <Link
@@ -191,7 +159,6 @@ export function Navbar() {
             </div>
           </div>
         </div>
-      </nav>
-    </>
+    </nav>
   );
 }
