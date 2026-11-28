@@ -36,6 +36,32 @@ export function PorchSheet({
             ? "Front Porch Report · SAMPLE"
             : "Front Porch Report"}
         </p>
+        {!report.demo ? (
+          <div className="no-print mb-8">
+            <p className="mb-3 max-w-xl text-sm leading-relaxed text-sage">
+              This page is yours to keep. No contract attached. Reply when you
+              have a minute, or call us.
+            </p>
+            <div className="flex flex-row flex-wrap gap-2">
+              <a
+                href={`mailto:${site.email}`}
+                className="btn-primary !px-3.5 !py-1.5 !text-sm"
+                aria-label="Email Evergreen Reach"
+              >
+                Reply
+                <IconMail />
+              </a>
+              <a
+                href={site.phoneHref}
+                className="btn-ghost !px-3.5 !py-1.5 !text-sm"
+                aria-label="Call Evergreen Reach"
+              >
+                Call
+                <IconPhone />
+              </a>
+            </div>
+          </div>
+        ) : null}
         <TitleTag className="font-display mb-3 text-3xl font-semibold tracking-tight text-cream sm:text-4xl">
           {report.business || "Unnamed shop"}
         </TitleTag>
@@ -67,32 +93,6 @@ export function PorchSheet({
         <p className="font-display mt-8 mb-3 text-xl leading-snug text-cream sm:text-2xl">
           {report.headline || "Six lamps. Plain English. One next move each."}
         </p>
-        {!report.demo ? (
-          <div className="no-print mt-1">
-            <p className="mb-5 max-w-xl text-sm leading-relaxed text-sage">
-              This page is yours to keep. No contract attached. Reply when you
-              have a minute, or call us.
-            </p>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <a
-                href={`mailto:${site.email}`}
-                className="btn-primary"
-                aria-label="Email Evergreen Reach"
-              >
-                Reply
-                <IconMail />
-              </a>
-              <a
-                href={site.phoneHref}
-                className="btn-ghost"
-                aria-label="Call Evergreen Reach"
-              >
-                Call
-                <IconPhone />
-              </a>
-            </div>
-          </div>
-        ) : null}
 
         <div className="my-8">
           <PorchLamps signals={report.signals} />
