@@ -1,0 +1,22 @@
+{
+  "redirects": [
+    {
+      "source": "/p/:slug/n",
+      "destination": "https://www.evergreen-reach.com/porch/:slug?utm_source=email&utm_medium=nudge&utm_campaign=porch",
+      "statusCode": 308
+    },
+    {
+      "source": "/p/:slug",
+      "destination": "https://www.evergreen-reach.com/porch/:slug?utm_source=email&utm_medium=icebreaker&utm_campaign=porch",
+      "statusCode": 308
+    }
+  ],
+  "headers": [
+    {
+      "source": "/p/:path*",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    }
+  ]
+}

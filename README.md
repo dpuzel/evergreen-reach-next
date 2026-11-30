@@ -55,7 +55,7 @@ Commit and push. The `/notes` index, homepage teaser, sitemap, and `/notes/rss.x
 
 ### Front Porch Reports
 
-Drop a JSON file in `src/content/porch/your-slug.json`. Individual reports are shareable at `/porch/your-slug` and stay out of the sitemap (`noindex`). Compose in HCC or by hand, then commit the file.
+Drop a JSON file in `src/content/porch/your-slug.json`. Individual reports are shareable at `/porch/your-slug` and stay out of the sitemap (`noindex`). Compose in HCC or by hand, then commit the file. Cold-email short links are `/p/your-slug` (icebreaker) and `/p/your-slug/n` (nudge); both 308 to the sheet with UTMs. Unknown slugs land on the porch 404.
 
 ## Commands
 
