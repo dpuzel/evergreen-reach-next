@@ -109,13 +109,18 @@ const RELATED_BOOST = new Set([
   "how-to-stop-missing-local-calls-and-leads",
 ]);
 
+const RELATED_LIFT = new Set([
+  "why-most-small-businesses-dont-need-a-big-marketing-plan",
+  "why-field-notes-exist",
+]);
+
 function relatedRank(a: NoteMeta, b: NoteMeta) {
   const boost = Number(RELATED_BOOST.has(b.slug)) - Number(RELATED_BOOST.has(a.slug));
   if (boost) return boost;
   return byDateThenTitle(a, b);
 }
 
-/** Same topic first, boosted hours/calls notes, then newest. */
+/** Same topic first, lift underlinked bench notes, then hours/calls, then newest. */
 export function getRelatedNotes(slug: string, limit = 3): NoteMeta[] {
   const all = getNotes();
   const current = all.find((note) => note.slug === slug);
@@ -140,7 +145,8 @@ export function getRelatedNotes(slug: string, limit = 3): NoteMeta[] {
     : rest
   ).sort(relatedRank);
 
-  take(same, Math.min(2, limit));
+  take(same, 1);
+  take(same.filter((note) => RELATED_LIFT.has(note.slug)));
   take(others.filter((note) => RELATED_BOOST.has(note.slug)));
   take(same);
   take(others);

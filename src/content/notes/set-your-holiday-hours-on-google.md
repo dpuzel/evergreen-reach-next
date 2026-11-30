@@ -1,11 +1,12 @@
 ---
-title: "Set your holiday hours on Google before Thanksgiving"
-summary: "A ten-minute fix that keeps customers from driving to a locked door, plus how to handle shorter winter hours."
+title: "How to Set Holiday Hours on Google Business Profile"
+summary: "Step-by-step guide to adding Special hours on Google for Christmas, New Year's, and holidays, plus how to update shorter winter hours in 10 minutes."
 date: "2026-11-08"
+updated: "2026-11-30"
 topic: "Google listing"
 ---
 
-Thanksgiving is Thursday, November 26. Between now and New Year's, a lot of local shops close early, close for a day, or open late. Google doesn't know any of that unless you tell it.
+Between now and New Year's, a lot of local shops close early, close for a day, or open late. Google doesn't know any of that unless you tell it.
 
 So on the day before Thanksgiving, somebody searches your shop, sees your regular hours, and drives over. The door is locked. They don't call it a holiday. They call it a shop that can't keep its hours straight.
 
