@@ -1,0 +1,49 @@
+{
+  "slug": "truth-electric-solutions",
+  "business": "TRUTH Electric Solutions",
+  "town": "La Mesa",
+  "website": "https://truthelectricsolutions.com/",
+  "phone": "(619) 776-9696",
+  "generated": "2026-12-02",
+  "prospectId": "1796230609283-shbowhy",
+  "headline": "The website link on your Google listing goes to a directory, not to your site.",
+  "summary": "TRUTH Electric Solutions is a small La Mesa electrician, the kind of local trade neighbors pass along when they need troubleshooting, a panel or service upgrade, an EV charger, lighting, or help with a spa or remodel. Your Nextdoor page says you've been serving San Diego for 23 years, and you were named a 2026 Fave Award winner across Spring Valley, Santee, La Mesa, El Cajon, Jamul, and Lakeside. You're already on Google, as Truth Electric Solutions, with a phone number people can call. The leftover that stood out is the website link on that Google listing. It goes to a TopProz directory profile, not the site you already have, so a neighbor who taps it lands on a directory instead of your own page. That site is truthelectricsolutions.com. Your Nextdoor page doesn't list a website. Pointing the Google website field, and the website field on Nextdoor, at truthelectricsolutions.com would give people a clearer place to land. A smaller thing to settle when you have a minute: the name shows up two ways, TRUTH Electric Solutions on Nextdoor and Truth Electric Solutions on Google. Picking one and using it in both places keeps things consistent. We did not open the Google hours on this pass, and Nextdoor lists none. With Christmas and New Year's coming up, it's a good moment to check that any hours on your Google listing match your door, including any holiday or winter hours.",
+  "signals": [
+    {
+      "id": "found",
+      "lamp": "lit",
+      "note": "You have a Google listing for Truth Electric Solutions, and a Nextdoor page for TRUTH Electric Solutions. That's a solid start. Neighbors already know where to send each other, and you were named a 2026 Fave Award winner on Nextdoor.",
+      "next": "Keep the Google listing in good shape as the place a new customer will look you up, and use the same shop name on Google and on Nextdoor."
+    },
+    {
+      "id": "call",
+      "lamp": "lit",
+      "note": "Your number, (619) 776-9696, is on your Google listing and on your Nextdoor page. A referred customer can call you on the first try.",
+      "next": "Keep (619) 776-9696 as the single number on Google, on Nextdoor, and on truthelectricsolutions.com."
+    },
+    {
+      "id": "hours",
+      "lamp": "dim",
+      "note": "We did not get a full read of the Google hours, so this page doesn't quote them. Nextdoor lists none.",
+      "next": "Check that any hours on your Google listing match the hours you actually keep, including holiday and winter hours for Christmas and New Year's, and add the same hours to Nextdoor when you can."
+    },
+    {
+      "id": "photos",
+      "lamp": "dim",
+      "note": "We did not open the photos on your Google listing on this pass, so this page doesn't describe them.",
+      "next": "Keep a few fresh photos on the listing when you can, so people can see the kind of electrical work you do."
+    },
+    {
+      "id": "site",
+      "lamp": "dim",
+      "note": "The website link on your Google listing goes to a TopProz directory profile, not the site you already have at truthelectricsolutions.com. A neighbor who taps it lands on a directory instead of your own page. Your Nextdoor page doesn't list a website either.",
+      "next": "Point the website field on your Google listing, and on Nextdoor, to https://truthelectricsolutions.com/."
+    },
+    {
+      "id": "nap",
+      "lamp": "dim",
+      "note": "Your phone and La Mesa service area are consistent on Google and Nextdoor, and there is no street on either listing, which fits a service-area business. The name isn't quite settled: Nextdoor says TRUTH Electric Solutions, and Google says Truth Electric Solutions.",
+      "next": "Pick one styling of the name and use it on Google, on Nextdoor, and anywhere else, and keep the same name and number in both places."
+    }
+  ]
+}
