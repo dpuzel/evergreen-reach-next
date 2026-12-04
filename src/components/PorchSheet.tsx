@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { IconMail, IconPhone } from "@/components/Icons";
+import { IconMail } from "@/components/Icons";
 import { PorchLamps } from "@/components/PorchLamps";
 import { site } from "@/lib/site";
 import {
@@ -37,38 +37,9 @@ export function PorchSheet({
       <div className="porch-ruled pointer-events-none absolute inset-0" aria-hidden />
 
       <header className="relative">
-        {report.demo ? (
-          <p className="eyebrow mb-4">Front Porch Report · SAMPLE</p>
-        ) : (
-          <>
-            <p className="eyebrow mb-4 hidden print:block">Front Porch Report</p>
-            <div className="no-print relative -mx-5 -mt-8 mb-8 border-b border-sage/15 bg-cream/[0.035] px-5 pb-6 pt-6 sm:-mx-10 sm:-mt-12 sm:px-10 sm:pt-8">
-              <p className="eyebrow mb-3">Front Porch Report</p>
-              <p className="mb-3 max-w-xl text-sm leading-relaxed text-sage">
-                This page is yours to keep. No contract attached. Reply when you
-                have a minute, or call us.
-              </p>
-              <div className="flex flex-row flex-wrap gap-2">
-                <a
-                  href={`mailto:${site.email}`}
-                  className="btn-primary !px-3.5 !py-1.5 !text-sm"
-                  aria-label="Email Evergreen Reach"
-                >
-                  Reply
-                  <IconMail />
-                </a>
-                <a
-                  href={site.phoneHref}
-                  className="btn-ghost !px-3.5 !py-1.5 !text-sm"
-                  aria-label="Call Evergreen Reach"
-                >
-                  Call
-                  <IconPhone />
-                </a>
-              </div>
-            </div>
-          </>
-        )}
+        <p className="eyebrow mb-4">
+          {report.demo ? "Front Porch Report · SAMPLE" : "Front Porch Report"}
+        </p>
         <TitleTag className="font-display mb-3 text-3xl font-semibold tracking-tight text-cream sm:text-4xl">
           {report.business || "Unnamed shop"}
         </TitleTag>
@@ -100,11 +71,13 @@ export function PorchSheet({
           {canonical}
         </p>
 
-        <p className="porch-headline font-display mt-8 mb-3 text-xl leading-snug text-cream sm:text-2xl">
+        <div className="porch-header-rule soft-divider my-8" aria-hidden />
+
+        <p className="porch-headline font-display mb-3 text-xl leading-snug text-cream sm:text-2xl">
           {report.headline || "Six lamps. Plain English. One next move each."}
         </p>
 
-        <aside className="porch-plain mt-8 rounded-xl border border-sage/20 bg-cream/[0.04] px-5 py-5 sm:px-6">
+        <aside className="porch-plain mt-6 rounded-xl border border-sage/20 bg-cream/[0.04] px-5 py-5 sm:px-6">
           <p className="eyebrow mb-4">In plain words</p>
           <dl className="space-y-4">
             <div>
@@ -145,14 +118,14 @@ export function PorchSheet({
           </div>
         )}
 
-        <div className="porch-lamps-wrap my-8">
-          <PorchLamps signals={report.signals} />
-        </div>
-
-        <p className="porch-summary max-w-xl text-[1.0625rem] leading-relaxed text-cream-dim">
+        <p className="porch-summary mt-8 max-w-xl text-[1.0625rem] leading-relaxed text-cream-dim">
           {report.summary}
         </p>
-        <p className="mt-4 text-sm tracking-wide text-sage">{scoreLine(report)}</p>
+
+        <div className="porch-lamps-wrap mt-8 mb-3">
+          <PorchLamps signals={report.signals} />
+        </div>
+        <p className="text-sm tracking-wide text-sage">{scoreLine(report)}</p>
       </header>
 
       <ol className="porch-signals relative mt-10 space-y-8">
