@@ -125,75 +125,79 @@ export function PorchSheet({
       </header>
 
       <ol className="porch-signals relative mt-10 space-y-8">
-        {report.signals.map((signal, index) => (
-          <li
-            key={signal.id}
-            className="porch-signal border-t border-sage/10 pt-6"
-          >
-            <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="font-display text-xl font-semibold text-cream">
-                <span className="mr-2 text-sage/50">
-                  {String(index + 1).padStart(2, "0")}
+        {report.signals.map((signal, index) => {
+          const last = index === report.signals.length - 1;
+          return (
+            <li
+              key={signal.id}
+              className={`porch-signal border-t border-sage/10 pt-6${last ? " porch-close" : ""}`}
+            >
+              <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+                <h2 className="font-display text-xl font-semibold text-cream">
+                  <span className="mr-2 text-sage/50">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  {SIGNAL_COPY[signal.id].label}
+                </h2>
+                <span
+                  className={`text-xs font-semibold tracking-[0.16em] uppercase ${
+                    signal.lamp === "lit"
+                      ? "text-sage"
+                      : signal.lamp === "dim"
+                        ? "text-bark-warm"
+                        : "text-sage/45"
+                  }`}
+                >
+                  {LAMP_COPY[signal.lamp].label}
                 </span>
-                {SIGNAL_COPY[signal.id].label}
-              </h2>
-              <span
-                className={`text-xs font-semibold tracking-[0.16em] uppercase ${
-                  signal.lamp === "lit"
-                    ? "text-sage"
-                    : signal.lamp === "dim"
-                      ? "text-bark-warm"
-                      : "text-sage/45"
-                }`}
-              >
-                {LAMP_COPY[signal.lamp].label}
-              </span>
-            </div>
-            <p className="mb-3 text-sm text-sage/70">
-              {SIGNAL_COPY[signal.id].question}
-            </p>
-            <p className="mb-3 leading-relaxed text-cream-dim">
-              {signal.note || "Not scored yet."}
-            </p>
-            <p className="text-sm leading-relaxed text-cream">
-              <span className="text-sage">Next move. </span>
-              {signal.next || "Not yet."}
-            </p>
-          </li>
-        ))}
+              </div>
+              <p className="mb-3 text-sm text-sage/70">
+                {SIGNAL_COPY[signal.id].question}
+              </p>
+              <p className="mb-3 leading-relaxed text-cream-dim">
+                {signal.note || "Not scored yet."}
+              </p>
+              <p className="text-sm leading-relaxed text-cream">
+                <span className="text-sage">Next move. </span>
+                {signal.next || "Not yet."}
+              </p>
+              {last ? (
+                <footer className="porch-sheet-footer relative mt-12 border-t border-sage/10 pt-8">
+                  {report.demo ? (
+                    <div className="mb-4 max-w-xl">
+                      <p className="mb-5 leading-relaxed text-cream-dim">
+                        Same six lamps we use for a real shop. This one is a SAMPLE.
+                        Not a real listing. Not a client send.
+                      </p>
+                      {embedded ? (
+                        <Link href="/#contact" className="btn-primary">
+                          Request one for your shop
+                        </Link>
+                      ) : null}
+                    </div>
+                  ) : (
+                    <p className="mb-4 max-w-xl leading-relaxed text-cream-dim">
+                      We put this together as a neighbor would. No contract attached.
+                    </p>
+                  )}
+                  <p className="text-xs tracking-wide text-sage/50">
+                    Evergreen Reach · Field notebook, not a pitch deck.
+                  </p>
+                  {actions ? (
+                    <div className="no-print mt-8">
+                      {actions}
+                      <p className="mt-3 max-w-xl text-xs leading-relaxed text-sage/60">
+                        Turn off Headers and footers in the print dialog to keep the
+                        address off the page.
+                      </p>
+                    </div>
+                  ) : null}
+                </footer>
+              ) : null}
+            </li>
+          );
+        })}
       </ol>
-
-      <footer className="porch-sheet-footer relative mt-12 border-t border-sage/10 pt-8">
-        {report.demo ? (
-          <div className="mb-4 max-w-xl">
-            <p className="mb-5 leading-relaxed text-cream-dim">
-              Same six lamps we use for a real shop. This one is a SAMPLE. Not
-              a real listing. Not a client send.
-            </p>
-            {embedded ? (
-              <Link href="/#contact" className="btn-primary">
-                Request one for your shop
-              </Link>
-            ) : null}
-          </div>
-        ) : (
-          <p className="mb-4 max-w-xl leading-relaxed text-cream-dim">
-            We put this together as a neighbor would. No contract attached.
-          </p>
-        )}
-        <p className="text-xs tracking-wide text-sage/50">
-          Evergreen Reach · Field notebook, not a pitch deck.
-        </p>
-        {actions ? (
-          <div className="no-print mt-8">
-            {actions}
-            <p className="mt-3 max-w-xl text-xs leading-relaxed text-sage/60">
-              Turn off Headers and footers in the print dialog to keep the address
-              off the page.
-            </p>
-          </div>
-        ) : null}
-      </footer>
     </article>
   );
 }

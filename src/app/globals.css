@@ -601,10 +601,19 @@ textarea:focus-visible {
 
   .porch-plain,
   .porch-next,
-  .porch-signal,
-  .porch-sheet-footer {
+  .porch-signal {
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+
+  .porch-close {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .porch-sheet-footer {
+    break-before: avoid;
+    page-break-before: avoid;
   }
 
   .porch-plain,
