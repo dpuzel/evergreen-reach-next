@@ -1,0 +1,49 @@
+{
+  "slug": "fc-drywall-repairs",
+  "business": "FC Drywall & Repairs",
+  "town": "El Cajon",
+  "website": "https://fcdrywallrepairs.wixsite.com/drywallrepairs",
+  "phone": "(619) 502-0181",
+  "generated": "2026-12-04",
+  "prospectId": "1796403126793-htd3r15",
+  "headline": "You're on Nextdoor and a 2024 Neighborhood Favorite. Google hasn't met this name yet.",
+  "summary": "FC Drywall & Repairs is a small El Cajon drywall and repair shop: drywall repair, framing, painting, flooring, and custom builds. Your Nextdoor page says you have over 25 years of experience serving San Diego County, and you were named a Neighborhood Favorite in 2024. The biggest leftover is Google. We couldn't find a Google listing under the name FC Drywall & Repairs, or under the number on your Nextdoor page, so anyone who searches Google for drywall repair in El Cajon finds other shops instead. A free Google listing under the same name and number you already use on Nextdoor would give people a clear place to find you. Your Nextdoor page links to a Linktree, which points to a simple Wix site, a Facebook page, and an Instagram page, so people already have a few places to learn about you. The missing piece is a Google listing that ties them together.",
+  "signals": [
+    {
+      "id": "found",
+      "lamp": "out",
+      "note": "When we searched Google's business listings for FC Drywall & Repairs in El Cajon, nothing came back under that name or under the number on your Nextdoor page. Your Nextdoor page is clearly working, including a Neighborhood Favorite nod in 2024. Customers who aren't on Nextdoor have no clear way to find this name on Maps.",
+      "next": "Set up a free Google listing for FC Drywall & Repairs in El Cajon, using the same name and number you already use on Nextdoor, and pick categories that match the drywall and repair work you actually take on."
+    },
+    {
+      "id": "call",
+      "lamp": "lit",
+      "note": "Your number, (619) 502-0181, is on your Nextdoor page, and that's a solid place for neighbors to reach you. A referred customer can call you on the first try.",
+      "next": "Keep (619) 502-0181 as the single number everywhere, including a new Google listing."
+    },
+    {
+      "id": "hours",
+      "lamp": "out",
+      "note": "Without a Google listing under this name, neighbors who search Maps have no hours to go by for FC Drywall & Repairs.",
+      "next": "When you set up the Google listing, add the hours you actually work. If you close early or take a day off around Christmas or New Year's, put those dates on the listing so a neighbor doesn't plan a job for a day you're off."
+    },
+    {
+      "id": "photos",
+      "lamp": "out",
+      "note": "Without a Google listing under this name, there's no place on Maps for searchers to see examples of your work. For drywall and repair jobs, a few clear photos do a lot of the convincing.",
+      "next": "On your next few jobs, with the customer's okay, snap a couple of photos and add them to the Google listing once it exists."
+    },
+    {
+      "id": "site",
+      "lamp": "dim",
+      "note": "Your Nextdoor page links to a Linktree, which points to a free Wix site, a Facebook page, and an Instagram page. You're easy to find from Nextdoor, but not from Google.",
+      "next": "Use the Wix site as the website link on your new Google listing, and keep the same name and number everywhere."
+    },
+    {
+      "id": "nap",
+      "lamp": "dim",
+      "note": "Your phone is the same on Nextdoor, your Linktree, and your Wix site. El Cajon is listed on your Nextdoor page, and no street is printed, so we left the street off this page.",
+      "next": "Keep the same name and number on a new Google listing that you already use on Nextdoor. You can choose whether the listing shows a street or is set up as a service-area business."
+    }
+  ]
+}
