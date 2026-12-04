@@ -23,7 +23,6 @@ export function PorchSheet({
 }) {
   const TitleTag = embedded ? "h2" : "h1";
   const plain = plainWordsFor(report);
-  const canonical = `${site.url}/porch/${report.slug}`;
   const mailto = `mailto:${site.email}?subject=${encodeURIComponent(
     `Front Porch · ${report.business || "your shop"}`,
   )}`;
@@ -67,9 +66,6 @@ export function PorchSheet({
             ) : null}
           </p>
         )}
-        <p className="porch-canonical mt-2 text-xs tracking-wide text-sage/60">
-          {canonical}
-        </p>
 
         <div className="porch-header-rule soft-divider my-8" aria-hidden />
 
@@ -192,8 +188,8 @@ export function PorchSheet({
           <div className="no-print mt-8">
             {actions}
             <p className="mt-3 max-w-xl text-xs leading-relaxed text-sage/60">
-              Turn off Headers and footers in the print dialog. The clean link is
-              already on the report.
+              Turn off Headers and footers in the print dialog to keep the address
+              off the page.
             </p>
           </div>
         ) : null}
