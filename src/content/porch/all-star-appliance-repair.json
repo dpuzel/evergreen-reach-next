@@ -1,0 +1,49 @@
+{
+  "slug": "all-star-appliance-repair",
+  "business": "All Star Appliance Repair",
+  "town": "El Cajon",
+  "website": "",
+  "phone": "(619) 901-1831",
+  "generated": "2026-12-04",
+  "prospectId": "1796403125393-ky5wdna",
+  "headline": "Neighbors already recommend you on Nextdoor. People searching Google won't find you.",
+  "summary": "All Star Appliance Repair is a small El Cajon shop that fixes washers, dryers, dishwashers, ovens, stoves, microwaves, and refrigerators, and also does dryer vent cleaning. On Nextdoor you were named a Neighborhood Favorite in 2023, 2024, and 2025, and neighbors already know to look for you there. The biggest leftover is Google. We couldn't find a Google listing for All Star Appliance Repair at all, so anyone who searches Google for appliance repair in El Cajon, or nearby towns like Alpine, finds other shops instead. A free Google Business Profile would give people a clear place to find you. We didn't find a website you own. The only web link we found is a localsearch.com directory page, so Nextdoor is the clearest home we can point people to right now.",
+  "signals": [
+    {
+      "id": "found",
+      "lamp": "out",
+      "note": "When we searched Google's business listings for All Star Appliance Repair in El Cajon, nothing came back for you. Other appliance shops showed up, but they were different businesses. Your Nextdoor listing includes Neighborhood Favorite nods in 2023, 2024, and 2025. Customers who aren't on Nextdoor have no way to find you on Maps.",
+      "next": "Set up a free Google Business Profile for All Star Appliance Repair in El Cajon, and pick categories that match the appliance repair work you actually take on."
+    },
+    {
+      "id": "call",
+      "lamp": "dim",
+      "note": "Your Nextdoor page lists (619) 901-1831, but the localsearch.com page for your shop lists (619) 333-1182, and a few other directories list (619) 201-9817. Different numbers in different places can send a neighbor to the wrong one.",
+      "next": "Pick the one number you want customers to use, and make it the same on Nextdoor, localsearch.com, and a new Google listing."
+    },
+    {
+      "id": "hours",
+      "lamp": "lit",
+      "note": "Your Nextdoor and localsearch.com pages both show Monday to Friday 8 AM to 6 PM, closed Saturday and Sunday. Once a Google listing is up, add those same hours.",
+      "next": "If you take time off around Christmas or New Year's, add those dates on Google so a neighbor doesn't think you're available when you're not."
+    },
+    {
+      "id": "photos",
+      "lamp": "out",
+      "note": "Without a Google listing, there's no place on Maps for searchers to see examples of your work. For appliance repair, a few clear photos of finished jobs do a lot of the convincing.",
+      "next": "On your next few jobs, with the customer's okay, snap a couple of photos and add them to the Google listing once it exists."
+    },
+    {
+      "id": "site",
+      "lamp": "out",
+      "note": "We didn't find a website All Star Appliance Repair owns. The only web link we found is a localsearch.com directory page, not a site of your own. For a small appliance shop that's normal, but it means Nextdoor is the clearest home you have online. A Google listing can cover most of what a small website would.",
+      "next": "Start with the Google listing and use your Nextdoor listing link on it, and claim the Nextdoor page while you're there, so searchers can see what neighbors say. A simple one-page site can wait until you want it."
+    },
+    {
+      "id": "nap",
+      "lamp": "dim",
+      "note": "Your name and El Cajon location match on Nextdoor and localsearch.com, but the phone number doesn't (see above). With no Google listing yet, there isn't a second public listing to compare against.",
+      "next": "Keep the same name and number on the new Google listing that you already use on Nextdoor. You can choose whether the listing shows a street or is set up as a service-area business."
+    }
+  ]
+}
