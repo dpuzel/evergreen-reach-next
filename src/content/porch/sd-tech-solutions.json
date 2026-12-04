@@ -6,6 +6,11 @@
   "generated": "2026-09-05",
   "demo": true,
   "headline": "The helpdesk is real. The map still thinks you have a storefront cousin.",
+  "plainWords": {
+    "wrong": "Someone searching for SD Tech Solutions can land on San Diego Tech Solutions in 92154, SD Tech Services in Escondido, or SD Tech LLC in Poway. Reviews under your exact name are thin, so it's hard to tell which door is yours.",
+    "cost": "A stranger looking for a San Diego IT partner can hire the wrong shop.",
+    "fix": "Keep the public name consistent on every listing you actually claim: SD Tech Solutions, San Diego, IT partner, service area. That way the real shop is the one people find."
+  },
   "summary": "This is a real San Diego IT partner, founded 2020, no storefront, with a site that already says the quiet part: monthly managed IT billed by the seat, serving the greater San Diego area. The line on LinkedIn is The IT Helpdesk for San Diego Businesses. The door is an inbox, not a pin. A neighbor typing the name can still land on San Diego Tech Solutions in 92154, SD Tech Services in Escondido, or SD Tech LLC in Poway. Those shops are not you. Thin review surface under this exact name is how the hallway stays crowded.",
   "signals": [
     {

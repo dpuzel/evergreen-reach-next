@@ -12,10 +12,10 @@ function LampDot({ lamp, label }: { lamp: Lamp; label: string }) {
   return (
     <span className="flex flex-col items-center gap-1.5">
       <span
-        className={`h-3.5 w-3.5 rounded-full ${glow}`}
+        className={`porch-lamp-dot h-3.5 w-3.5 rounded-full ${glow}`}
         aria-hidden
       />
-      <span className="max-w-[4.5rem] text-center text-[0.62rem] leading-tight tracking-wide text-sage/70">
+      <span className="porch-lamp-label max-w-[4.5rem] text-center text-[0.62rem] leading-tight tracking-wide text-sage/70">
         {label}
       </span>
     </span>
@@ -25,7 +25,7 @@ function LampDot({ lamp, label }: { lamp: Lamp; label: string }) {
 export function PorchLamps({ signals }: { signals: PorchSignal[] }) {
   return (
     <div
-      className="flex flex-wrap items-start justify-center gap-x-5 gap-y-4 sm:justify-between"
+      className="porch-lamps flex flex-wrap items-start justify-center gap-x-5 gap-y-4 sm:justify-between"
       role="img"
       aria-label="Porch lamps for each signal"
     >

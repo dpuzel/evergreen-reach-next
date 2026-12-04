@@ -7,7 +7,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative border-t border-sage/10 pt-16 pb-[calc(4rem+env(safe-area-inset-bottom,0px))]">
+    <footer className="site-footer relative border-t border-sage/10 pt-16 pb-[calc(4rem+env(safe-area-inset-bottom,0px))]">
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
         <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
           <div className="flex flex-col items-center gap-3 md:items-start">

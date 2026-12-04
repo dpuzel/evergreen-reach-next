@@ -56,7 +56,7 @@ export default async function PorchReportPage({ params }: PorchPageProps) {
 
   return (
     <SiteShell>
-      <main className="relative mx-auto max-w-3xl px-5 pt-28 pb-24 sm:px-6 md:pt-36">
+      <main className="porch-page relative mx-auto max-w-3xl px-5 pt-28 pb-24 sm:px-6 md:pt-36">
         <p className="no-print mb-8">
           <Link
             href="/porch"

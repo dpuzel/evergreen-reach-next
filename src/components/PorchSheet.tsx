@@ -7,6 +7,7 @@ import {
   LAMP_COPY,
   SIGNAL_COPY,
   formatPorchDate,
+  plainWordsFor,
   scoreLine,
   type PorchReport,
 } from "@/lib/porch-core";
@@ -21,6 +22,11 @@ export function PorchSheet({
   embedded?: boolean;
 }) {
   const TitleTag = embedded ? "h2" : "h1";
+  const plain = plainWordsFor(report);
+  const canonical = `${site.url}/porch/${report.slug}`;
+  const mailto = `mailto:${site.email}?subject=${encodeURIComponent(
+    `Front Porch · ${report.business || "your shop"}`,
+  )}`;
 
   return (
     <article
@@ -90,26 +96,70 @@ export function PorchSheet({
             ) : null}
           </p>
         )}
+        <p className="porch-canonical mt-2 text-xs tracking-wide text-sage/60">
+          {canonical}
+        </p>
 
-        <p className="font-display mt-8 mb-3 text-xl leading-snug text-cream sm:text-2xl">
+        <p className="porch-headline font-display mt-8 mb-3 text-xl leading-snug text-cream sm:text-2xl">
           {report.headline || "Six lamps. Plain English. One next move each."}
         </p>
 
-        <div className="my-8">
+        <aside className="porch-plain mt-8 rounded-xl border border-sage/20 bg-cream/[0.04] px-5 py-5 sm:px-6">
+          <p className="eyebrow mb-4">In plain words</p>
+          <dl className="space-y-4">
+            <div>
+              <dt className="text-xs font-semibold tracking-[0.16em] uppercase text-sage">
+                What&apos;s wrong
+              </dt>
+              <dd className="mt-1 leading-relaxed text-cream">{plain.wrong}</dd>
+            </div>
+            <div>
+              <dt className="text-xs font-semibold tracking-[0.16em] uppercase text-sage">
+                What it costs you
+              </dt>
+              <dd className="mt-1 leading-relaxed text-cream">{plain.cost}</dd>
+            </div>
+            <div>
+              <dt className="text-xs font-semibold tracking-[0.16em] uppercase text-sage">
+                The one fix
+              </dt>
+              <dd className="mt-1 leading-relaxed text-cream">{plain.fix}</dd>
+            </div>
+          </dl>
+        </aside>
+
+        {embedded ? null : (
+          <div className="porch-next mt-5 rounded-xl border border-sage/25 bg-forest-800/35 px-5 py-5 sm:px-6">
+            <p className="font-display mb-2 text-lg text-cream">One next step</p>
+            <p className="mb-4 max-w-xl leading-relaxed text-cream-dim">
+              {`Reply to this email and we'll take the first pass on the one fix above. If you opened this in a browser, write ${site.email} and we'll start from there.`}
+            </p>
+            <a
+              href={mailto}
+              className="btn-primary no-print !px-3.5 !py-1.5 !text-sm"
+              aria-label={`Email ${site.email}`}
+            >
+              Write us
+              <IconMail />
+            </a>
+          </div>
+        )}
+
+        <div className="porch-lamps-wrap my-8">
           <PorchLamps signals={report.signals} />
         </div>
 
-        <p className="max-w-xl text-[1.0625rem] leading-relaxed text-cream-dim">
+        <p className="porch-summary max-w-xl text-[1.0625rem] leading-relaxed text-cream-dim">
           {report.summary}
         </p>
         <p className="mt-4 text-sm tracking-wide text-sage">{scoreLine(report)}</p>
       </header>
 
-      <ol className="relative mt-10 space-y-8">
+      <ol className="porch-signals relative mt-10 space-y-8">
         {report.signals.map((signal, index) => (
           <li
             key={signal.id}
-            className="border-t border-sage/10 pt-6"
+            className="porch-signal border-t border-sage/10 pt-6"
           >
             <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
               <h2 className="font-display text-xl font-semibold text-cream">
@@ -144,34 +194,36 @@ export function PorchSheet({
         ))}
       </ol>
 
-      <footer className="relative mt-12 border-t border-sage/10 pt-8">
+      <footer className="porch-sheet-footer relative mt-12 border-t border-sage/10 pt-8">
         {report.demo ? (
           <div className="mb-4 max-w-xl">
             <p className="mb-5 leading-relaxed text-cream-dim">
               Same six lamps we use for a real shop. This one is a SAMPLE. Not
               a real listing. Not a client send.
             </p>
-            <Link href="/#contact" className="btn-primary">
-              Request one for your shop
-            </Link>
+            {embedded ? (
+              <Link href="/#contact" className="btn-primary">
+                Request one for your shop
+              </Link>
+            ) : null}
           </div>
         ) : (
           <p className="mb-4 max-w-xl leading-relaxed text-cream-dim">
-            We put this together as a neighbor would. No contract attached. If you
-            want a hand tending the porch,{" "}
-            <a
-              href={`mailto:${site.email}`}
-              className="text-cream underline decoration-sage/40 underline-offset-4 hover:text-sage-light"
-            >
-              say hello
-            </a>
-            .
+            We put this together as a neighbor would. No contract attached.
           </p>
         )}
         <p className="text-xs tracking-wide text-sage/50">
           Evergreen Reach · Field notebook, not a pitch deck.
         </p>
-        {actions ? <div className="no-print mt-8">{actions}</div> : null}
+        {actions ? (
+          <div className="no-print mt-8">
+            {actions}
+            <p className="mt-3 max-w-xl text-xs leading-relaxed text-sage/60">
+              Turn off Headers and footers in the print dialog. The clean link is
+              already on the report.
+            </p>
+          </div>
+        ) : null}
       </footer>
     </article>
   );

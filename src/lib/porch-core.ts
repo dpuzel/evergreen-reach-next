@@ -17,6 +17,13 @@ export type PorchSignal = {
   next: string;
 };
 
+/** Three-line top of a porch. Author writes these. Missing lines fall back. */
+export type PlainWords = {
+  wrong: string;
+  cost: string;
+  fix: string;
+};
+
 export type PorchReport = {
   slug: string;
   business: string;
@@ -29,6 +36,7 @@ export type PorchReport = {
   demo?: boolean;
   headline: string;
   summary: string;
+  plainWords?: Partial<PlainWords>;
   signals: PorchSignal[];
 };
 
@@ -130,6 +138,42 @@ export function slugifyBusiness(name: string) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "")
     .slice(0, 60);
+}
+
+function firstSentence(text: string) {
+  const trimmed = text.replace(/\s+/g, " ").trim();
+  if (!trimmed) return "";
+  const match = trimmed.match(/^.*?[.!?](?=\s|$)/);
+  return match ? match[0] : trimmed;
+}
+
+export function plainWordsFor(report: PorchReport): PlainWords {
+  const authored = report.plainWords;
+  const wrong = authored?.wrong?.trim() ?? "";
+  const cost = authored?.cost?.trim() ?? "";
+  const fix = authored?.fix?.trim() ?? "";
+  if (wrong && cost && fix) return { wrong, cost, fix };
+
+  const firstNeed =
+    report.signals.find((signal) => signal.lamp !== "lit" && (signal.note || signal.next)) ??
+    report.signals.find((signal) => signal.lamp !== "lit") ??
+    report.signals[0];
+  const { out, dim } = reportScore(report);
+
+  return {
+    wrong:
+      firstSentence(firstNeed?.note || "") ||
+      report.headline ||
+      "The listing still needs a pass.",
+    cost: out
+      ? "This is costing you calls."
+      : dim
+        ? "A neighbor looking you up can land on the wrong door or the wrong hours."
+        : "The porch is tended. Keep it that way.",
+    fix:
+      firstSentence(firstNeed?.next || "") ||
+      "One pass on the listing, then we keep it honest.",
+  };
 }
 
 export function hccNoteFromReport(report: PorchReport) {

@@ -534,26 +534,52 @@ textarea:focus-visible {
 }
 
 @media print {
+  @page {
+    size: letter;
+    margin: 0.35in;
+  }
+
   nav,
-  footer,
+  .site-footer,
   .no-print {
     display: none !important;
   }
 
+  html,
   body {
     background: #f5f0e8 !important;
     color: #0a1f16 !important;
+    overflow: visible !important;
+    width: 100% !important;
   }
 
   body::before {
     display: none !important;
   }
 
+  .site-main {
+    padding: 0 !important;
+  }
+
+  .porch-page {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
   .porch-sheet {
     background: #f5f0e8 !important;
-    border-color: rgba(15, 76, 58, 0.2) !important;
+    border: none !important;
+    border-radius: 0 !important;
     box-shadow: none !important;
     color: #0a1f16 !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    font-size: 9.75pt;
+    line-height: 1.28;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .porch-sheet h1,
@@ -563,12 +589,114 @@ textarea:focus-visible {
   .porch-sheet span,
   .porch-sheet a,
   .porch-sheet time,
-  .porch-sheet li {
+  .porch-sheet li,
+  .porch-sheet dt,
+  .porch-sheet dd {
     color: #0a1f16 !important;
   }
 
   .porch-ruled {
     display: none !important;
+  }
+
+  .porch-plain,
+  .porch-next,
+  .porch-signal,
+  .porch-sheet-footer {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .porch-plain,
+  .porch-next {
+    border-color: rgba(10, 31, 22, 0.22) !important;
+    background: transparent !important;
+    padding: 0.4rem 0.55rem !important;
+    margin-top: 0.4rem !important;
+  }
+
+  .porch-plain dl > div + div {
+    margin-top: 0.3rem !important;
+  }
+
+  .porch-next p {
+    margin-bottom: 0 !important;
+  }
+
+  .porch-page .max-w-xl,
+  .porch-sheet .max-w-xl {
+    max-width: none !important;
+  }
+
+  .porch-sheet h1 {
+    font-size: 18pt !important;
+    margin-bottom: 0.2rem !important;
+  }
+
+  .porch-sheet h2 {
+    font-size: 11.5pt !important;
+  }
+
+  .porch-headline {
+    font-size: 13pt !important;
+    margin-top: 0.55rem !important;
+    margin-bottom: 0.35rem !important;
+  }
+
+  .porch-lamps-wrap {
+    margin: 0.45rem 0 !important;
+  }
+
+  .porch-summary {
+    font-size: 10pt !important;
+    line-height: 1.3 !important;
+  }
+
+  .porch-signals {
+    margin-top: 0.55rem !important;
+  }
+
+  .porch-signals > .porch-signal + .porch-signal {
+    margin-top: 0.28rem !important;
+  }
+
+  .porch-signal {
+    padding-top: 0.28rem !important;
+  }
+
+  .porch-signal p {
+    margin-bottom: 0.12rem !important;
+  }
+
+  .porch-sheet-footer {
+    margin-top: 0.5rem !important;
+    padding-top: 0.4rem !important;
+  }
+
+  .porch-lamps {
+    justify-content: space-between !important;
+    gap: 0.45rem !important;
+  }
+
+  .porch-lamp-dot {
+    width: 14px !important;
+    height: 14px !important;
+    box-shadow: none !important;
+    border: 1px solid #0a1f16 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .porch-lamp-label {
+    max-width: none !important;
+    font-size: 8.5pt !important;
+    line-height: 1.15 !important;
+    color: #0a1f16 !important;
+  }
+
+  .porch-canonical {
+    font-size: 8.5pt !important;
+    color: #0a1f16 !important;
   }
 
   a {
