@@ -7,13 +7,18 @@
   "generated": "2026-11-18",
   "prospectId": "1795020643018-mzykte8",
   "headline": "Neighbors already recommend you. Google hasn't met you yet.",
-  "summary": "Artisan Pro Handyman Service is an owner-operator shop in Santee, the kind of local handyman neighbors pass along when they need drywall, painting, carpentry, or general home repairs. On Nextdoor you were named a Neighborhood Favorite in 2025, and an April 2025 review says a drywall repair was on time and the work was great. The biggest leftover is Google. We couldn't find a Google listing for Artisan Pro Handyman Service at all, so anyone who searches Google for a Santee handyman or painter finds other shops instead. A free Google Business Profile, set up as a service-area business so a home address stays private, would give that reputation a clear place to land.",
+  "summary": "Artisan Pro Handyman Service is an owner-operator shop in Santee, the kind of local handyman neighbors pass along when they need drywall, painting, carpentry, or general home repairs. On Nextdoor you were named a Neighborhood Favorite in 2025, and an April 2025 review says a drywall repair was on time and the work was great. The biggest leftover is Google. We couldn't find a Google listing for Artisan Pro Handyman Service at all, so anyone who searches Google for a Santee handyman or painter finds other shops instead. A free Google listing, set up as a service-area business so a home address stays private, would give that reputation a clear place to land.",
+  "plainWords": {
+    "wrong": "We couldn't find a Google listing for Artisan Pro Handyman Service, so someone searching Google for a Santee handyman finds other shops.",
+    "cost": "The recommendations you've earned on Nextdoor can't be found by anyone who looks you up on Google.",
+    "fix": "Set up a free Google listing that keeps your home address private and covers Santee and the nearby areas you serve."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "out",
       "note": "When we searched Google's business listings for Artisan Pro Handyman Service in Santee, nothing came back for you. Other handyman shops showed up, but they were different businesses. Your Nextdoor page is clearly working, including a Neighborhood Favorite nod in 2025. Customers who aren't on Nextdoor have no way to find you.",
-      "next": "Set up a free Google Business Profile as a service-area business, so a home address stays private, and list Santee and the nearby areas you cover. Use the name you want to be known by, and pick categories that match the work you actually take on."
+      "next": "Set up a free Google listing as a service-area business, so a home address stays private, and list Santee and the nearby areas you cover. Use the name you want to be known by, and pick categories that match the work you actually take on."
     },
     {
       "id": "call",
