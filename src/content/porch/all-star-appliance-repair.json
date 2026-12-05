@@ -7,13 +7,18 @@
   "generated": "2026-12-04",
   "prospectId": "1796403125393-ky5wdna",
   "headline": "Neighbors already recommend you on Nextdoor. People searching Google won't find you.",
-  "summary": "All Star Appliance Repair is a small El Cajon shop that fixes washers, dryers, dishwashers, ovens, stoves, microwaves, and refrigerators, and also does dryer vent cleaning. On Nextdoor you were named a Neighborhood Favorite in 2023, 2024, and 2025, and neighbors already know to look for you there. The biggest leftover is Google. We couldn't find a Google listing for All Star Appliance Repair at all, so anyone who searches Google for appliance repair in El Cajon, or nearby towns like Alpine, finds other shops instead. A free Google Business Profile would give people a clear place to find you. We didn't find a website you own. The only web link we found is a localsearch.com directory page, so Nextdoor is the clearest home we can point people to right now.",
+  "summary": "All Star Appliance Repair is a small El Cajon shop that fixes washers, dryers, dishwashers, ovens, stoves, microwaves, and refrigerators, and also does dryer vent cleaning. On Nextdoor you were named a Neighborhood Favorite in 2023, 2024, and 2025, and neighbors already know to look for you there. The biggest leftover is Google. We couldn't find a Google listing for All Star Appliance Repair at all, so anyone who searches Google for appliance repair in El Cajon, or nearby towns like Alpine, finds other shops instead. A free Google listing would give people a clear place to find you. We didn't find a website you own. The only web link we found is a localsearch.com directory page, so Nextdoor is the clearest home we can point people to right now.",
+  "plainWords": {
+    "wrong": "We couldn't find a Google listing for All Star Appliance Repair, so a neighbor searching for appliance repair in El Cajon sees other shops instead.",
+    "cost": "Someone with a broken washer or oven can hire a different shop without ever knowing you're there.",
+    "fix": "Set up a Google listing as All Star Appliance Repair, with the one phone number you want customers to use, and show that same number on Nextdoor."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "out",
       "note": "When we searched Google's business listings for All Star Appliance Repair in El Cajon, nothing came back for you. Other appliance shops showed up, but they were different businesses. Your Nextdoor listing includes Neighborhood Favorite nods in 2023, 2024, and 2025. Customers who aren't on Nextdoor have no way to find you on Maps.",
-      "next": "Set up a free Google Business Profile for All Star Appliance Repair in El Cajon, and pick categories that match the appliance repair work you actually take on."
+      "next": "Set up a free Google listing for All Star Appliance Repair in El Cajon, and pick categories that match the appliance repair work you actually take on."
     },
     {
       "id": "call",
