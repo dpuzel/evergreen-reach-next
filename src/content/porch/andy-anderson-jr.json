@@ -7,13 +7,18 @@
   "generated": "2026-12-02",
   "prospectId": "1796230608355-t7fjy5s",
   "headline": "Neighbors already recommend you. Google hasn't met you yet.",
-  "summary": "Andy Anderson Jr does tree and yard care out of Spring Valley: tree removals and trimming, yard care, hauling, weed and brush clearing, and landscape work. On Nextdoor you were named a Neighborhood Favorite in 2023, 2024, and 2026, and neighbors across East County already know to look for you there. The biggest leftover is Google. We couldn't find a Google listing for Andy Anderson Jr at all, so anyone who searches Google for a tree service in Spring Valley finds other shops instead. A free Google Business Profile would give people a clear place to find you. We didn't find a website, so Nextdoor is the only home we can point people to right now.",
+  "summary": "Andy Anderson Jr does tree and yard care out of Spring Valley: tree removals and trimming, yard care, hauling, weed and brush clearing, and landscape work. On Nextdoor you were named a Neighborhood Favorite in 2023, 2024, and 2026, and neighbors across East County already know to look for you there. The biggest leftover is Google. We couldn't find a Google listing for Andy Anderson Jr at all, so anyone who searches Google for a tree service in Spring Valley finds other shops instead. A free Google listing would give people a clear place to find you. We didn't find a website, so Nextdoor is the only home we can point people to right now.",
+  "plainWords": {
+    "wrong": "We couldn't find a Google listing for Andy Anderson Jr, so someone searching Google for a tree service in Spring Valley sees other shops instead.",
+    "cost": "A neighbor who isn't on Nextdoor has no clear way to find you on Google or Maps.",
+    "fix": "Set up a free Google listing for Andy Anderson Jr in Spring Valley, with categories that match the tree and yard work you take on."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "out",
       "note": "When we searched Google's business listings for Andy Anderson Jr tree and yard care in Spring Valley, nothing came back for you. Other tree services showed up, but they were different businesses. Your Nextdoor page is clearly working, including Neighborhood Favorite nods in 2023, 2024, and 2026. Customers who aren't on Nextdoor have no way to find you on Maps.",
-      "next": "Set up a free Google Business Profile for Andy Anderson Jr in Spring Valley, and pick categories that match the tree and yard work you actually take on."
+      "next": "Set up a free Google listing for Andy Anderson Jr in Spring Valley, and pick categories that match the tree and yard work you actually take on."
     },
     {
       "id": "call",
