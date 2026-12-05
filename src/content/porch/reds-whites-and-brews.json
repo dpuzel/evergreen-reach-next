@@ -8,6 +8,11 @@
   "prospectId": "1793463967151-badygf3",
   "headline": "A Main Street landmark that neighbors keep voting for, with a website link that has quietly expired",
   "summary": "Reds Whites & Brews has the kind of story most bars would love to have: an 1883 general store on Ramona's Main Street, a hay barn stage out back and years of Nextdoor Neighborhood Favorite wins. Your Google listing is in good shape on the basics. It shows as open, the category is right, the phone number works from the listing and there are photos up. The one thing worth a look is the website. The link on Google goes to a Squarespace page that now says the site has expired, so anyone tapping through for the music lineup or wine list lands on an error page. It's a small fix, and the free page below walks through it, plus a few easy ways to keep everything else in good shape.",
+  "plainWords": {
+    "wrong": "The website link on your Google listing doesn't reach a working site, and the Squarespace page behind it says the website has expired.",
+    "cost": "Anyone who taps it for the music lineup or the wine list lands on an error page.",
+    "fix": "Renew the Squarespace plan, or point the website link on your Google listing at a page that opens, like your Nextdoor page."
+  },
   "signals": [
     {
       "id": "found",
