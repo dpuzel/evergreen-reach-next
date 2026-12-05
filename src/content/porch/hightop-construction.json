@@ -7,13 +7,18 @@
   "generated": "2026-11-16",
   "prospectId": "1794847728624-wcmvhst",
   "headline": "Neighbors already recommend you. Google hasn't met you yet.",
-  "summary": "HighTop Construction is a solo contractor in El Cajon, the kind of local shop neighbors pass along when they need a project done. On Nextdoor you were named a Neighborhood Favorite in 2025, and a June 2025 review says you were responsive, professional, and made a difficult process seamless. You replied to that neighbor a few days later. The biggest leftover is Google. We couldn't find a Google listing for HighTop Construction at all, so anyone who hears your name and searches for it in El Cajon comes up empty. A free Google Business Profile, set up as a service-area business so a home address stays private, would give that reputation a clear place to land. One smaller thing to settle first: your Nextdoor page title uses HighTop, and at least one review writes it Hi Top. Picking one spelling before the listing goes up will keep the name consistent.",
+  "summary": "HighTop Construction is a solo contractor in El Cajon, the kind of local shop neighbors pass along when they need a project done. On Nextdoor you were named a Neighborhood Favorite in 2025, and a June 2025 review says you were responsive, professional, and made a difficult process seamless. You replied to that neighbor a few days later. The biggest leftover is Google. We couldn't find a Google listing for HighTop Construction at all, so anyone who hears your name and searches for it in El Cajon comes up empty. A free Google listing, set up as a service-area business so a home address stays private, would give that reputation a clear place to land. One smaller thing to settle first: your Nextdoor page title uses HighTop, and at least one review writes it Hi Top. Picking one spelling before the listing goes up will keep the name consistent.",
+  "plainWords": {
+    "wrong": "We couldn't find a Google listing for HighTop Construction, so someone who hears your name and searches for it in El Cajon finds nothing.",
+    "cost": "The recommendations neighbors have given you on Nextdoor have nowhere to send people on Google.",
+    "fix": "Set up a free Google listing as HighTop Construction, covering El Cajon and nearby areas without showing a home address."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "out",
       "note": "When we searched Google's business listings for HighTop Construction in El Cajon, nothing came back for you. Similar names popped up, but they were different businesses. Your Nextdoor page is clearly working, including a Neighborhood Favorite nod in 2025. Customers who aren't on Nextdoor have no way to find you.",
-      "next": "Set up a free Google Business Profile as a service-area business, so a home address stays private, and list El Cajon and the nearby areas you cover. Use the name you want to be known by, and pick categories that match the work you actually take on."
+      "next": "Set up a free Google listing as a service-area business, so a home address stays private, and list El Cajon and the nearby areas you cover. Use the name you want to be known by, and pick categories that match the work you actually take on."
     },
     {
       "id": "call",
