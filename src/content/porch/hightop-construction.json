@@ -29,7 +29,7 @@
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "We didn't get a clear hours listing from our first look at your Nextdoor page. If hours aren't posted, people may not know when it's a good time to call.",
+      "note": "Your Nextdoor page doesn't list hours. Worth a quick check that it shows the hours you usually take calls, and that a new Google listing uses the same hours.",
       "next": "Add the hours you usually take calls to your Nextdoor page, and use the same hours on Google once the listing is up."
     },
     {
