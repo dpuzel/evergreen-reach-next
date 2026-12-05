@@ -8,6 +8,11 @@
   "prospectId": "1794847734724-raitz99",
   "headline": "The trading post is easy to find. The website isn't.",
   "summary": "Lyons Valley Trading Post is a rural stop in Jamul: groceries, beer and local wine, alfalfa and bermuda hay, livestock feed, propane, and fresh produce, with a coffee cart on site. You've got a live Google listing, which is a strong start, and the address and phone are easy to find. The biggest leftover is your own website. When we tried lyonsvalleytradingpost.com, the page didn't load, and the secure version didn't connect either. Nextdoor and Yellow Pages both send people to that address, so a neighbor who clicks through gets a dead page instead of your hours or how to reach you. A couple of smaller leftovers would help too. The website link on your Google listing points to an old mobile Facebook page, not your own domain. And the hours don't quite agree: Google has you closing at 8 PM Monday through Friday, while Nextdoor shows a 7 PM close. Get the site loading again, or point every listing at a page that actually opens, and line up the hours, and the rest of the listing is already in good shape.",
+  "plainWords": {
+    "wrong": "Your website, lyonsvalleytradingpost.com, didn't load when we checked, and the Nextdoor and Yellow Pages links that point to it end at an error page.",
+    "cost": "A neighbor who clicks through for your hours or contact details gets an error instead.",
+    "fix": "Get the site loading again, or point the Nextdoor, Yellow Pages, and Google links at a page that opens."
+  },
   "signals": [
     {
       "id": "found",
