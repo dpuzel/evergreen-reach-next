@@ -8,6 +8,11 @@
   "prospectId": "1796403126793-htd3r15",
   "headline": "You're on Nextdoor and a 2024 Neighborhood Favorite. Google hasn't met this name yet.",
   "summary": "FC Drywall & Repairs is a small El Cajon drywall and repair shop: drywall repair, framing, painting, flooring, and custom builds. Your Nextdoor page says you have over 25 years of experience serving San Diego County, and you were named a Neighborhood Favorite in 2024. The biggest leftover is Google. We couldn't find a Google listing under the name FC Drywall & Repairs, or under the number on your Nextdoor page, so anyone who searches Google for drywall repair in El Cajon finds other shops instead. A free Google listing under the same name and number you already use on Nextdoor would give people a clear place to find you. Your Nextdoor page links to a Linktree, which points to a simple Wix site, a Facebook page, and an Instagram page, so people already have a few places to learn about you. The missing piece is a Google listing that ties them together.",
+  "plainWords": {
+    "wrong": "We couldn't find a Google listing for FC Drywall & Repairs under that name or the number on your Nextdoor page, so someone searching Google for drywall repair in El Cajon finds other shops.",
+    "cost": "Someone looking for a local drywall or repair shop can hire a different company without ever seeing you.",
+    "fix": "Set up a free Google listing under the same name and number you use on Nextdoor, and link your Wix site."
+  },
   "signals": [
     {
       "id": "found",
