@@ -73,7 +73,17 @@ export const SIGNAL_COPY: Record<
 export const LAMP_COPY: Record<Lamp, { label: string; hint: string }> = {
   lit: { label: "Lit", hint: "Tended. Keep it that way." },
   dim: { label: "Low", hint: "Showing, but it needs a pass." },
-  out: { label: "Out", hint: "This is costing you calls." },
+  out: { label: "Out", hint: "This lamp needs a pass." },
+};
+
+/** Calm cost line when a porch has no authored plainWords.cost. */
+export const FALLBACK_COST: Record<SignalId, string> = {
+  found: "People nearby can miss you when they search.",
+  call: "Someone ready to hire can give up before they reach you.",
+  hours: "A neighbor can show up at the wrong time, or think you are closed.",
+  photos: "Someone new has little to go on before they decide to visit.",
+  site: "A tap on the website link can land somewhere dead or confusing.",
+  nap: "A neighbor looking you up can land on the wrong name or the wrong door.",
 };
 
 export function emptySignals(): PorchSignal[] {
@@ -147,6 +157,23 @@ function firstSentence(text: string) {
   return match ? match[0] : trimmed;
 }
 
+function listingCopy(text: string) {
+  return text.replace(/Google Business Profile/gi, "Google listing");
+}
+
+/** First out lamp, then first dim. Lit lamps are never the fallback source. */
+export function fallbackSignal(report: PorchReport): PorchSignal | undefined {
+  const usable = (signal: PorchSignal) => Boolean(signal.note || signal.next);
+  const out =
+    report.signals.find((signal) => signal.lamp === "out" && usable(signal)) ??
+    report.signals.find((signal) => signal.lamp === "out");
+  if (out) return out;
+  return (
+    report.signals.find((signal) => signal.lamp === "dim" && usable(signal)) ??
+    report.signals.find((signal) => signal.lamp === "dim")
+  );
+}
+
 export function plainWordsFor(report: PorchReport): PlainWords {
   const authored = report.plainWords;
   const wrong = authored?.wrong?.trim() ?? "";
@@ -154,26 +181,51 @@ export function plainWordsFor(report: PorchReport): PlainWords {
   const fix = authored?.fix?.trim() ?? "";
   if (wrong && cost && fix) return { wrong, cost, fix };
 
-  const firstNeed =
-    report.signals.find((signal) => signal.lamp !== "lit" && (signal.note || signal.next)) ??
-    report.signals.find((signal) => signal.lamp !== "lit") ??
-    report.signals[0];
-  const { out, dim } = reportScore(report);
+  const need = fallbackSignal(report);
+  const headline = report.headline?.trim() ?? "";
 
   return {
-    wrong:
-      firstSentence(firstNeed?.note || "") ||
-      report.headline ||
-      "The listing still needs a pass.",
-    cost: out
-      ? "This is costing you calls."
-      : dim
-        ? "A neighbor looking you up can land on the wrong door or the wrong hours."
-        : "The porch is tended. Keep it that way.",
-    fix:
-      firstSentence(firstNeed?.next || "") ||
-      "One pass on the listing, then we keep it honest.",
+    wrong: listingCopy(
+      headline ||
+        firstSentence(need?.note || "") ||
+        "The listing still needs a pass.",
+    ),
+    cost: need ? FALLBACK_COST[need.id] : "",
+    fix: listingCopy(
+      firstSentence(need?.next || "") ||
+        "One pass on the Google listing, then we keep it honest.",
+    ),
   };
+}
+
+/** Pre-publish checks for Mailman (and anyone shipping a porch JSON). */
+export function porchPublishWarnings(
+  report: PorchReport,
+  keepOut: string[] = [],
+): string[] {
+  const warnings: string[] = [];
+  const authored = report.plainWords;
+  if (
+    !authored?.wrong?.trim() ||
+    !authored?.cost?.trim() ||
+    !authored?.fix?.trim()
+  ) {
+    warnings.push("missing plainWords (wrong, cost, fix)");
+  }
+
+  const blob = JSON.stringify(report);
+  if (blob.includes("\u2014")) warnings.push("em dash in copy");
+  if (/google business profile/i.test(blob)) {
+    warnings.push('phrase "Google Business Profile" (say "Google listing")');
+  }
+  for (const name of keepOut) {
+    const needle = name.trim();
+    if (!needle) continue;
+    if (blob.toLowerCase().includes(needle.toLowerCase())) {
+      warnings.push(`keep-out name: ${needle}`);
+    }
+  }
+  return warnings;
 }
 
 export function hccNoteFromReport(report: PorchReport) {

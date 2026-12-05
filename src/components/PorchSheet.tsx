@@ -82,12 +82,14 @@ export function PorchSheet({
               </dt>
               <dd className="mt-1 leading-relaxed text-cream">{plain.wrong}</dd>
             </div>
-            <div>
-              <dt className="text-xs font-semibold tracking-[0.16em] uppercase text-sage">
-                What it costs you
-              </dt>
-              <dd className="mt-1 leading-relaxed text-cream">{plain.cost}</dd>
-            </div>
+            {plain.cost ? (
+              <div>
+                <dt className="text-xs font-semibold tracking-[0.16em] uppercase text-sage">
+                  What it costs you
+                </dt>
+                <dd className="mt-1 leading-relaxed text-cream">{plain.cost}</dd>
+              </div>
+            ) : null}
             <div>
               <dt className="text-xs font-semibold tracking-[0.16em] uppercase text-sage">
                 The one fix
