@@ -7,7 +7,7 @@
   "generated": "2026-12-09",
   "prospectId": "1787870535706-e9059r4",
   "headline": "Fifty years of flowers. The hours still tell three stories.",
-  "summary": "This is a Ramona florist on Main Street with a claimed Yelp page and plenty of photos. A neighbor still has to guess whether the shop is open until 2 or until 8: Yelp and the hours table on sunvalleyflorist.net say 9 to 8, while Google, the note on the same page and floristramonaca.com say 9 to 2. There are also two phone numbers on the about page and two websites for the same shop. That guess is where a same-day bouquet goes somewhere else.",
+  "summary": "This is a Ramona florist with a claimed Yelp page and plenty of photos. A neighbor still has to guess whether the shop is open until 2 or until 8: Yelp and the hours table on sunvalleyflorist.net say 9 to 8, while Google, the note on the same page and floristramonaca.com say 9 to 2. There are also two phone numbers on the about page and two websites for the same shop. That guess is where a same-day bouquet goes somewhere else.",
   "plainWords": {
     "wrong": "Yelp and the hours table on sunvalleyflorist.net say Monday to Friday 9 to 8, while Google, the note on the same page and floristramonaca.com say 9 to 2.",
     "cost": "A neighbor planning a same-day bouquet at 5 cannot tell whether the shop is open, and may take the order somewhere else.",
@@ -17,7 +17,7 @@
     {
       "id": "found",
       "lamp": "lit",
-      "note": "You show up for florist in Ramona. Yelp is claimed and the pin is 677 Main Street. This is a long-standing shop, not a new one.",
+      "note": "You show up for florist in Ramona. Yelp is claimed and there is a pin in Ramona. This is a long-standing shop, not a new one.",
       "next": "Keep the category florist in Ramona. A 1-800 site should not steal the pin from a designer who has been doing this for fifty years."
     },
     {
@@ -47,8 +47,8 @@
     {
       "id": "nap",
       "lamp": "dim",
-      "note": "Street is 677 Main Street. Name is consistent. Phone is two numbers, and the shop has two websites.",
-      "next": "Keep 677 Main Street. Then pick the one public phone and the one public website. Name and street are already doing their job."
+      "note": "The address is consistent. Name is consistent. Phone is two numbers, and the shop has two websites.",
+      "next": "Keep the same address. Then pick the one public phone and the one public website. Name and address are already doing their job."
     }
   ]
 }
