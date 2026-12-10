@@ -17,7 +17,7 @@
     {
       "id": "found",
       "lamp": "lit",
-      "note": "You show up for dog grooming in Santee. Yelp is claimed, 4.5 from about a hundred reviews, and Google has a listing at 9730 Cuyamaca. People looking for a local groomer can find you.",
+      "note": "You show up for dog grooming in Santee. Yelp is claimed, 4.5 from about a hundred reviews, and Google has a listing in Santee. People looking for a local groomer can find you.",
       "next": "Keep Google as a Santee pet groomer at Suite A. PURRology next door should not steal the pin."
     },
     {
@@ -47,7 +47,7 @@
     {
       "id": "nap",
       "lamp": "dim",
-      "note": "Address is 9730 Cuyamaca, Suite A. Phone is good. The name is several names: FURology, Furology, Pet SPaw, Pet Spa, FURology Inc. PURRology SPaw and Retreat sits in Suite D, same building, different phone. Two sister doors is fine. Two Google pins that look like one shop is how a cat person lands in the dog salon.",
+      "note": "Address shows Suite A. Phone is good. The name is several names: FURology, Furology, Pet SPaw, Pet Spa, FURology Inc. PURRology SPaw and Retreat sits in Suite D, same building, different phone. Two sister doors is fine. Two Google pins that look like one shop is how a cat person lands in the dog salon.",
       "next": "Pick FURology Pet SPaw as the public name. Put Suite A on every listing. Keep PURRology as its own listing at Suite D."
     }
   ]
