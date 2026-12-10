@@ -1,19 +1,24 @@
 {
   "slug": "paws-place-grooming",
   "business": "Paws Place Grooming",
-  "town": "Lakeside, CA",
-  "website": "http://www.pawsplacegrooming.com",
+  "town": "Lakeside",
+  "website": "www.pawsplacegrooming.com",
   "phone": "(619) 443-3647",
-  "generated": "2026-08-20",
+  "generated": "2026-12-09",
   "prospectId": "1786387259778-ksm0xha",
-  "headline": "The shop is real. The map is arguing with itself.",
-  "summary": "Stacey is easy to like in person. Online, a neighbor has to guess which address is yours, which hours are true, and whether the website even belongs to the shop. That guess is where calls go to die.",
+  "headline": "The shop is real. Google has it listed twice, and the website link does not load.",
+  "summary": "This is a real Lakeside grooming shop with a phone number that stays the same everywhere. Directories now agree on one address, which is good news. What is left is on Google: the shop shows up as two listings with the same phone, one of them has no address and no website, and the website link on the other one did not load when we checked. A neighbor has to guess which listing is real and whether the website belongs to the shop.",
+  "plainWords": {
+    "wrong": "The three-address mess is mostly cleaned up, nice, but Google shows two Paws Place Grooming listings with the same phone, and the website link on one of them did not load when we checked.",
+    "cost": "A neighbor can land on the listing that says closed on Tuesday, or tap the website link and hit an error instead of the shop.",
+    "fix": "Keep one Google listing, and take off the website link that does not load until you have a page of your own."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "dim",
-      "note": "You appear in local searches, but listings do not agree on where you are. Channel Road, Highway 8 Business, and Casa Grande all show up in the wild.",
-      "next": "Claim or clean the Google listing so there is one pin. Hide or mark the old addresses as moved."
+      "note": "Directories now agree on one address. Google lists Paws Place Grooming twice, with the same phone (619) 443-3647. One of them shows no address and no website.",
+      "next": "Claim or merge the two Google listings so there is one pin, and keep the current address on it."
     },
     {
       "id": "call",
@@ -24,26 +29,26 @@
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "Instagram says Tuesday through Saturday 9 to 4, Sunday 10 to 2 for DIY. Facebook says by appointment only. Both can be true. They do not read as true together.",
-      "next": "Write one sentence: when you take appointments, when DIY is open. Put that sentence in all three places."
+      "note": "Directories now show Tuesday to Saturday 9 to 4, Sunday 10 to 2, closed Monday. The two Google listings disagree on Tuesday: one open, one closed.",
+      "next": "Write one sentence: when you take appointments, when DIY is open. Put that sentence on Google and every directory."
     },
     {
       "id": "photos",
       "lamp": "dim",
-      "note": "Instagram has life in it. The public listings do not clearly show the new Channel Road shop the way a stranger would need.",
+      "note": "Instagram has life in it. The public listings do not clearly show the new shop the way a stranger would need.",
       "next": "Shoot the storefront, the tubs, and two freshly done dogs this week. Put the same three photos on Google."
     },
     {
       "id": "site",
       "lamp": "out",
-      "note": "The domain listed as the shop website does not load the shop. It currently shows unrelated pages. That is not a small rot. It is a broken front door.",
-      "next": "Take the old domain off Yelp and Google until you own a page that is actually yours. A simple one-pager beats a hijacked URL."
+      "note": "The website on Google, pawsplacegrooming.com, returned a server error when we checked. We did not find a working site of the shop's own.",
+      "next": "Take the website link off the Google listing and Yelp until you have a page of your own. A simple one-pager beats a broken link."
     },
     {
       "id": "nap",
-      "lamp": "out",
-      "note": "Name is close. Phone is good. Address is a mess. Three locations in the public record is how people drive to the wrong lot.",
-      "next": "Pick 9838 Channel Road if that is home now. Make every listing say that, and only that."
+      "lamp": "dim",
+      "note": "Directories and one Google listing show the current address, and the phone is the same everywhere. A second Google listing has no address at all.",
+      "next": "Keep the current address as the one address. Merge or remove the listing that has no address."
     }
   ]
 }
