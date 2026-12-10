@@ -1,13 +1,18 @@
 {
   "slug": "cake-by-sierra",
   "business": "Cake by Sierra",
-  "town": "El Cajon, CA",
-  "website": "https://www.cakebysierra.com/",
+  "town": "El Cajon",
+  "website": "www.cakebysierra.com",
   "phone": "(858) 381-4208",
-  "generated": "2026-08-26",
+  "generated": "2026-12-09",
   "prospectId": "1786387244460-mu015qd",
-  "headline": "The cakes are the easy part. The hours tell three different stories.",
-  "summary": "This is a real custom cake shop with a real site, strong photos, and people who already love the work. A neighbor still has to guess whether they can walk in, call during listed hours, or only order online. That guess is where birthday plans go sideways.",
+  "headline": "The cakes are the easy part. Your hours now line up almost everywhere.",
+  "summary": "This is a real custom cake shop with a real site, strong photos, and people who already love the work. Google, Yelp, MapQuest and Yahoo now agree on the hours, which is good news. What is left is a mismatch of another kind: the kitchen does pickups and deliveries by appointment, but the posted hours read like a walk-in counter, and Facebook still says Always open. A parent planning a birthday can show up at a door that is only open by appointment.",
+  "plainWords": {
+    "wrong": "Google, Yelp and MapQuest now agree on Tuesday to Sunday, 9 to 4:30, but Facebook still says \"Always open\" for a kitchen that takes orders by appointment.",
+    "cost": "A parent planning a birthday can read those hours as a walk-in counter and show up at a door that is only open by appointment.",
+    "fix": "Add one line to Google and Facebook (orders online, pickup and delivery by appointment, not a walk-in shop) and take \"Always open\" off Facebook."
+  },
   "signals": [
     {
       "id": "found",
@@ -17,15 +22,15 @@
     },
     {
       "id": "call",
-      "lamp": "dim",
-      "note": "The number that belongs to you is (858) 381-4208. It is on the site and Facebook. A random directory still lists (858) 210-5959. Two numbers means some cake questions never arrive.",
-      "next": "Put 381-4208 everywhere public. Flag or ignore the 210 number until it disappears."
+      "lamp": "lit",
+      "note": "(858) 381-4208 is on Google, the site, Facebook, Yelp, Yahoo and MapQuest. We did not find the old second number, (858) 210-5959, today.",
+      "next": "Keep (858) 381-4208 as the one public number everywhere, and watch that the old 210 number stays gone."
     },
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "The site says appointment only, no walk-ins, no same-day pickup. Yelp and MapQuest show 9 to 5 most days. Facebook says Always open. One listing even says 24 hours. A parent planning a Saturday cake cannot tell which is true.",
-      "next": "Write one sentence and copy it everywhere: orders online, pickup and delivery by appointment, not a walk-in bakery. Then turn off 24 hours and Always open."
+      "note": "Google, Yelp, MapQuest and Yahoo now all show Tuesday to Sunday, 9 to 4:30, closed Monday. Facebook still says Always open, and the site says pickups and deliveries are by appointment, so the posted hours read like a walk-in shop.",
+      "next": "Write one sentence and copy it everywhere: orders online, pickup and delivery by appointment, not a walk-in bakery. Then take Always open off Facebook."
     },
     {
       "id": "photos",
@@ -36,14 +41,14 @@
     {
       "id": "site",
       "lamp": "dim",
-      "note": "cakebysierra.com loads, explains the kitchen, and has an order form. It still has leftover template chrome and a couple of typos. The real door is the inquiry form, and that door works.",
+      "note": "cakebysierra.com loads, explains the kitchen, and has an order form. It still has leftover template chrome and a typo (\"Sweet Centerpeice\"). The real door is the inquiry form, and that door works.",
       "next": "Keep the form. Put the phone, the appointment-only line, and the email above the fold on a phone. Cut the leftover Wix bits."
     },
     {
       "id": "nap",
-      "lamp": "dim",
-      "note": "Name and 1423 Cuyamaca St line up. Phone is mostly right. Hours do not. For an appointment-only kitchen, wrong hours are as bad as a wrong address. They send people to a door that is not staffed.",
-      "next": "Fix hours first. Name and address are already doing their job."
+      "lamp": "lit",
+      "note": "Name, the address and the phone line up on Yelp, MapQuest, Yahoo and Facebook. Hours now agree too, apart from Facebook.",
+      "next": "Nothing to fix here. Keep the same name, address and phone on every new listing."
     }
   ]
 }
