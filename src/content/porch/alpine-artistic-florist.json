@@ -1,13 +1,18 @@
 {
   "slug": "alpine-artistic-florist",
   "business": "Alpine Artistic Florist",
-  "town": "Alpine, CA",
-  "website": "https://alpineartisticflorist.com/",
+  "town": "Alpine",
+  "website": "alpineartisticflorist.com/",
   "phone": "(619) 445-7974",
-  "generated": "2026-08-27",
+  "generated": "2026-12-09",
   "prospectId": "1787857881712-48o7pop",
-  "headline": "Thirty years in Alpine. Google still sends people to Suite 103.",
-  "summary": "This is a real local florist, not a 1-800 broker. Yelp is 4.9, BloomNation is full of delivery notes, and the phone actually reaches the shop. After the restaurant fire they moved down the hall to Suite 119. The site says so in a banner. Every public address, including the Google maps link, still says 103.",
+  "headline": "Thirty years in Alpine. The site banner says Suite 119, and Google and the listings say 103.",
+  "summary": "This is a real local florist, not a 1-800 broker. Yelp is 4.9 and the phone actually reaches the shop. The one thing a neighbor cannot tell is which suite to walk to. The site banner says the shop is temporarily in Suite 119, while Google, the site header, Yelp and the directories all print Suite 103.",
+  "plainWords": {
+    "wrong": "The site banner says the shop is temporarily in Suite 119, but Google, the site header, Yelp and the directories we looked at all print Suite 103.",
+    "cost": "A neighbor driving over to pick up flowers cannot tell which suite is the shop's right now.",
+    "fix": "Pick the suite the shop is using today and put that one on the site header, the banner and every listing the same morning, keeping the banner only if you are still in 119."
+  },
   "signals": [
     {
       "id": "found",
@@ -18,14 +23,14 @@
     {
       "id": "call",
       "lamp": "dim",
-      "note": "The number that belongs to you is (619) 445-7974. It is on the site, Yelp, and BloomNation. Public inboxes split three ways: alpineartisticflorist@yahoo.com, support@alpineartisticflorist.com, and a Gmail on the site footer. Some directories also list extra 320 numbers. Two extra numbers and three inboxes means some flower questions never arrive.",
-      "next": "Keep 445-7974 as the only public phone. Pick one inbox. Put that pair on Google, Yelp, BloomNation, and the footer."
+      "note": "The number that belongs to you is (619) 445-7974. It is on the site and Google. Directories still list other numbers: (619) 485-0296 on Yahoo and (619) 320-7519 on unilocal.",
+      "next": "Keep 445-7974 as the only public phone, and ask the directories that list the other numbers to remove them."
     },
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "BloomNation and AllBiz say Monday through Friday 10 to 5, Saturday 10 to 1. Yelp and the site FAQ say 11 to 4 on weekdays, Saturday 10 to 1. The site footer says Saturday by appointment only. A neighbor planning a Saturday pickup cannot tell if the door is staffed.",
-      "next": "Write one hour card, including Saturday. Copy it to Google, Yelp, BloomNation, and the site footer the same morning."
+      "note": "Yelp, ezlocal and unilocal now say Monday to Friday 10 to 5, Saturday 10 to 1. Google says Monday to Friday 11 to 4, Saturday closed. The site text says Saturday by appointment.",
+      "next": "Write one hour card, including Saturday. Copy it to Google, Yelp and the site footer the same morning."
     },
     {
       "id": "photos",
@@ -36,14 +41,14 @@
     {
       "id": "site",
       "lamp": "dim",
-      "note": "alpineartisticflorist.com loads, belongs to you, and takes an order. The fire note is on the home page: temporarily in Suite 119. The header, the footer, and the Google maps link still say Suite 103. A stranger who skips the banner drives to the old door.",
-      "next": "Change the structured address to 119 until you move back. Keep the fire note so neighbors know why. Put hours and the phone above the fold."
+      "note": "alpineartisticflorist.com loads, belongs to you, and takes an order. The banner says the shop is temporarily in Suite 119, while the site header still says Suite 103.",
+      "next": "Make the banner and the header say the same suite. If you are in 119, change the header; if you are back in 103, take the banner down."
     },
     {
       "id": "nap",
-      "lamp": "out",
-      "note": "Name is consistent. Phone is good. The street is 1730 Alpine Blvd. The suite is not. Yelp, BloomNation, AllBiz, and Google still say 103. The shop is in 119 after the restaurant fire. Wrong suite is as bad as a wrong address. It sends people to a door that is dark.",
-      "next": "Put Suite 119 on Google, Yelp, BloomNation, and the maps link today. When you return to 103, change it the same morning."
+      "lamp": "dim",
+      "note": "Google, Yelp, Yahoo, ezlocal, unilocal and the site header print Suite 103 at 1730 Alpine Blvd. Only the site banner says 119.",
+      "next": "Pick the suite you are in today and use it everywhere the same morning. If you move, change it the same day."
     }
   ]
 }
