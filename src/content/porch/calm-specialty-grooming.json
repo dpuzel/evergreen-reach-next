@@ -1,18 +1,23 @@
 {
   "slug": "calm-specialty-grooming",
   "business": "Calm Specialty Grooming",
-  "town": "Alpine, CA",
-  "website": "https://www.csgalpine.com/",
+  "town": "Alpine",
+  "website": "www.csgalpine.com/",
   "phone": "(619) 509-8333",
-  "generated": "2026-09-03",
+  "generated": "2026-12-10",
   "prospectId": "1788374531913-7c5rylt",
-  "headline": "The reviews already know Samuel. Sunday still looks like a walk-in.",
-  "summary": "This is a real mother-and-son shop for nervous dogs, kennel-free, with a 5.0 Yelp page. The phone is the door. Directories print Sunday 8 to 6 like a walk-in salon. The site never prints a week. A neighbor with an anxious dog can drive to Arnold Way on a day the chair is not staffed for drop-ins.",
+  "headline": "The reviews already show the care. The contact page still has a September banner.",
+  "summary": "This is a real mother-and-son shop for nervous dogs, kennel-free, and the phone is the door. The contact page still has a scrolling banner, \"Accepting Cat Grooming September 7th & 14th!\", plus leftover Wix \"top of page\" and \"bottom of page\" text. In December, those September dates can make a neighbor wonder whether anyone is still taking bookings. The site still does not print a week.",
+  "plainWords": {
+    "wrong": "The contact page still has a scrolling banner that says \"Accepting Cat Grooming September 7th & 14th!\", plus leftover Wix \"top of page\" and \"bottom of page\" text.",
+    "cost": "A neighbor who opens your contact page in December to ask about a groom sees September dates, and may wonder whether anyone is still taking bookings.",
+    "fix": "Take down the September banner and clear the Wix leftovers, so the contact page looks as current as the grooming."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "lit",
-      "note": "You show up for dog grooming in Alpine. Yelp is 5.0 from about 14 reviews, and people already ask for Samuel by name. A neighbor looking for a quiet groomer can find you.",
+      "note": "You show up for dog grooming in Alpine. Yelp is 5.0 from about 14 reviews. A neighbor looking for a quiet groomer can find you.",
       "next": "Keep the category pet groomer in Alpine. Kennel-free and special-needs should stay in the listing, not just the about page."
     },
     {
@@ -24,8 +29,8 @@
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "Yahoo and MapQuest print Tuesday through Sunday 8 to 6, Monday closed. Yelp has shown closed until 8 and open until 6. The site does not print a week. The FAQ says appointments preferred, walk-ins call ahead. A map that looks like Sunday walk-in is how a nervous dog waits at a locked door.",
-      "next": "Write one hour card, including Sunday, and one line: appointment preferred, call or text ahead. Copy it to Google, Yelp, and the contact page the same morning."
+      "note": "When we looked at Google, it showed 8 to 6, seven days a week, including Monday. The site still does not print a week.",
+      "next": "Write one hour card, including Monday and Sunday, and one line: appointment preferred, call or text ahead. Copy it to Google and the contact page the same morning."
     },
     {
       "id": "photos",
@@ -36,14 +41,14 @@
     {
       "id": "site",
       "lamp": "dim",
-      "note": "csgalpine.com loads and belongs to you. Services, about, and contact are there. Leftover Wix chrome is still public: top of page, bottom of page, and a 4k+ Happy Customers block on a shop registered in October 2024. There is no book button. Hours are missing. A phone visitor has to hunt for the number.",
-      "next": "Put the phone, the suite, and the appointment line above the fold. Cut the leftover counters. The brochure can stay. The book-now door is still call or text."
+      "note": "csgalpine.com loads and belongs to you. Services, about, and contact are there. The contact page still has a scrolling banner, \"Accepting Cat Grooming September 7th & 14th!\", which is out of date in December, plus leftover Wix \"top of page\" and \"bottom of page\" text. The contact page title is cut off as \"Contact | Calmspecialtygroomin\". Hours are missing.",
+      "next": "Take down the September banner and clear the Wix leftovers. Fix the cut-off page title. Put the phone and the appointment line above the fold. The book-now door is still call or text."
     },
     {
       "id": "nap",
       "lamp": "dim",
-      "note": "Name and phone line up. The contact page says 2065 Arnold Way, STE #102. Yahoo, Nextdoor, and Yellow Pages often drop the suite. MapQuest has #102. Two doors in the same building is how a neighbor walks into the wrong unit.",
-      "next": "Put Suite 102 on Google, Yelp, and the directories. Street and phone are already doing their job."
+      "note": "Name and phone line up. The contact page shows a suite number, and some directories drop it, which can send a neighbor to the wrong unit in the same building.",
+      "next": "Put the suite number on Google, Yelp, and the directories. Name and phone are already doing their job."
     }
   ]
 }
