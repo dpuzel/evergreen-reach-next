@@ -17,7 +17,7 @@
     {
       "id": "found",
       "lamp": "lit",
-      "note": "You show up for bakery in Santee. Yelp is claimed as Angela's Eccentric Kitchen, about 4.4 from a couple hundred reviews, and there is a pin at 8925 Carlton Hills. People looking for bread and cake can find the building.",
+      "note": "You show up for bakery in Santee. Yelp is claimed as Angela's Eccentric Kitchen, about 4.4 from a couple hundred reviews, and there is a pin in Santee. People looking for bread and cake can find the building.",
       "next": "Keep the category bakery. The old name should not be the first result a stranger gets."
     },
     {
