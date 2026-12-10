@@ -1,13 +1,18 @@
 {
   "slug": "angelas-eccentric-kitchen",
   "business": "Angela's Eccentric Kitchen",
-  "town": "Santee, CA",
-  "website": "https://www.angelaseccentrickitchen.com/",
+  "town": "Santee",
+  "website": "www.angelaseccentrickitchen.com/",
   "phone": "(619) 562-0762",
-  "generated": "2026-08-27",
+  "generated": "2026-12-09",
   "prospectId": "1787857879335-mwqgxa2",
-  "headline": "The sourdough already speaks for itself. The old name is still on the porch.",
-  "summary": "This is a real Santee bakery with a real storefront in the GTM center, a claimed Yelp page, and people who followed Angela from the farmers market. A neighbor searching Eccentric International Chefs still lands on the old Facebook page, and three inboxes mean some cake questions never arrive.",
+  "headline": "The sourdough already speaks for itself. The site still has a Mother's Day menu and the old name.",
+  "summary": "This is a real Santee bakery with a real storefront, a claimed Yelp page, and neighbors who already love the bread. Google shows the shop under its current name, Angela's Eccentric Kitchen. The website is a season behind: the menu still says \"Mothers Day Specials!\" in December, and the site description still carries the old Eccentric International Chefs Bakery name.",
+  "plainWords": {
+    "wrong": "The website menu still says \"Mothers Day Specials!\" in December, and the site description still carries the old Eccentric International Chefs Bakery name.",
+    "cost": "A neighbor looking for holiday orders sees a menu that reads a season behind and a name that is not the shop's anymore, so they may wonder if anyone is taking orders.",
+    "fix": "Swap the Mother's Day menu link for a holiday orders page or one line, and change the site description to Angela's Eccentric Kitchen."
+  },
   "signals": [
     {
       "id": "found",
@@ -17,15 +22,15 @@
     },
     {
       "id": "call",
-      "lamp": "dim",
-      "note": "The number (619) 562-0762 is consistent. The new Facebook uses info@angelaseccentrickitchen.com. The contact page uses AngelasEccentricKitchen@gmail.com. The old Eccentric International Chefs page still lists angelashomebakedkitchen@gmail.com. Three inboxes means some cake questions never arrive.",
-      "next": "Pick one public inbox. Put it on the site, the new Facebook, and Yelp. Take the other two off every listing."
+      "lamp": "lit",
+      "note": "The site shows one inbox, and the number (619) 562-0762 is the one we have. We only looked at the site for this check.",
+      "next": "Keep that one inbox and that one phone on the site, Yelp and Facebook."
     },
     {
       "id": "hours",
-      "lamp": "dim",
-      "note": "The contact page and Yelp say Tuesday through Friday 6 to 3, Saturday 6 to 4, closed Sunday and Monday. WeddingWire and an old chamber listing still say 5 a.m. Chula Vista Farmers Market is Sundays 10 to 2 as Angela's Kitchen. A neighbor who trusts Yelp thinks Sunday is closed.",
-      "next": "Write one sentence: shop hours here, market Sundays in Chula Vista. Copy that to Google, Yelp, and the home page."
+      "lamp": "lit",
+      "note": "Google shows Tuesday to Friday 7 to 3, Saturday 7 to 4, closed Sunday and Monday.",
+      "next": "Put the same hours on the site's contact page and Yelp so they match Google. If you still sell at a Sunday market, add one line saying so."
     },
     {
       "id": "photos",
@@ -36,14 +41,14 @@
     {
       "id": "site",
       "lamp": "dim",
-      "note": "angelaseccentrickitchen.com loads and belongs to you. There is a tasting form. Leftover Wix chrome is still public: top of page, bottom of page, and a specials page titled My Vxw Site Xptrsy. Mother's Day specials are still in the menu in August. Hours live only on the contact page.",
-      "next": "Put the name, Carlton Hills, the phone, and this week's hours above the fold. Cut the leftover Wix bits and the stale specials."
+      "note": "angelaseccentrickitchen.com loads and belongs to you. There is a tasting form. The menu still lists Mothers Day Specials in December, and the site description still uses the old Eccentric International Chefs Bakery name.",
+      "next": "Swap the Mother's Day menu link for a holiday orders page or one line, and change the site description to Angela's Eccentric Kitchen. Put the name, the phone and this week's hours above the fold."
     },
     {
       "id": "nap",
       "lamp": "dim",
-      "note": "Street is 8925 Carlton Hills Blvd. Phone is good. The name is two names: Angela's Eccentric Kitchen and Eccentric International Chefs. Facebook still has both pages. WeddingWire and the chamber still use the old one. Two names is how a birthday cake order goes to a shop that no longer answers.",
-      "next": "Pick Angela's Eccentric Kitchen as the public name. Rename or mark the old Facebook page as moved. Ask WeddingWire and the chamber to follow."
+      "note": "Google already says Angela's Eccentric Kitchen. The site description still uses the old name.",
+      "next": "Pick Angela's Eccentric Kitchen as the public name and use it in the site description. Check that any old Facebook page, WeddingWire and chamber listing use it too."
     }
   ]
 }
