@@ -1,19 +1,24 @@
 {
   "slug": "furology-pet-spaw",
   "business": "FURology Pet SPaw",
-  "town": "Santee, CA",
-  "website": "https://furologypetspaw.com/",
+  "town": "Santee",
+  "website": "furologypetspaw.com/",
   "phone": "(619) 334-6218",
-  "generated": "2026-08-27",
+  "generated": "2026-12-09",
   "prospectId": "1786387276428-bure9y4",
   "headline": "Yelp already shows the work. The site still says Click to edit.",
-  "summary": "This is a real Santee grooming salon with a claimed Yelp page, a hundred-plus photos, and people who already send their dogs to Lindsey and the team. A neighbor still has to guess whether Wednesday is open, and the website still shows leftover builder chrome a stranger can tap. That is the whole porch problem.",
+  "summary": "This is a real Santee grooming salon with a claimed Yelp page, a hundred-plus photos, and people who already send their dogs there. Google and the site agree Wednesday is closed, which settles the biggest question. What a visitor can still see is leftover builder text on the website and a contact form that shows an error, and Sunday hours that differ between the site and Google.",
+  "plainWords": {
+    "wrong": "The website still shows builder leftovers a neighbor can see: \"Click to edit\" text in the columns and an \"Invalid Form properties detected\" message in the contact form.",
+    "cost": "Someone who lands on the site to ask a question sees draft text and an error message, and may wonder whether the shop is taking messages.",
+    "fix": "Take the editor leftovers off the site and clear the contact form message, so the page looks as finished as the salon does."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "lit",
       "note": "You show up for dog grooming in Santee. Yelp is claimed, 4.5 from about a hundred reviews, and Google has a listing at 9730 Cuyamaca. People looking for a local groomer can find you.",
-      "next": "Keep Google as a Santee pet groomer at Suite A. PURRology next door and a Myrtle Beach shop that also uses FURology should not steal the pin."
+      "next": "Keep Google as a Santee pet groomer at Suite A. PURRology next door should not steal the pin."
     },
     {
       "id": "call",
@@ -24,8 +29,8 @@
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "The site and Yelp say Wednesday closed, then 8 to 5:30 the rest of the week, Saturday until 6, Sunday 8:30 to 4:30. Giftly and Facebook still show Wednesday 8 to 5:30. A neighbor who trusts the directory drives to a locked door.",
-      "next": "If Wednesday is closed, write that once and copy it to Facebook, Giftly, and Google the same morning."
+      "note": "Google and the site agree Wednesday is closed. Sunday still differs: the site says 8:30 to 4:30, Google says 8 to 4. We did not recheck Giftly or Facebook.",
+      "next": "Pick the real Sunday hours and put the same ones on Google and the site. Then copy them to Facebook and Giftly the same morning."
     },
     {
       "id": "photos",
@@ -36,8 +41,8 @@
     {
       "id": "site",
       "lamp": "dim",
-      "note": "furologypetspaw.com loads and belongs to you. Hours, phone, and the address are on it. Leftover builder chrome is still public: Click to edit, Column, a contact form that says Invalid Form properties detected. A phone visitor has to hunt past the draft bits.",
-      "next": "Take the editor buttons off. Put the phone, Wednesday hours, and the book button above the fold on a phone. That is enough site for now."
+      "note": "furologypetspaw.com loads and belongs to you. Hours, phone, and the address are on it. Leftover builder text is still public: \"Click to edit\" shows up in the columns, and the contact form says \"Invalid Form properties detected\". A phone visitor has to hunt past the draft bits.",
+      "next": "Take the editor text off and clear the contact form message. Put the phone, the hours and the book button above the fold on a phone."
     },
     {
       "id": "nap",
