@@ -8,6 +8,11 @@
   "prospectId": "1795193975414-x6b0yee",
   "headline": "A Learn more link on your Google listing points to a site that doesn't load.",
   "summary": "F-con inc is a Ramona roofing and general contracting shop, the kind of local outfit neighbors pass along when they need a roof or a broader project. On Nextdoor you were named a Neighborhood Favorite in 2025, and you already have a Google listing, which is a strong start. The biggest leftover is a Learn more link in a From the owner post on that listing. That link points to f-con.us, but that site doesn't load right now, so anyone who taps it from Google hits a dead end. A second leftover: we found two listings that share the same phone number. The main one, F-CON Roofing & General Contracting, is a service-area card. The second, Roofing & General Contracting | F-CON, is based in Ramona and is a thinner card with no website. Get the site loading again, or take that Learn more link off the post, and then clear or merge the second card so neighbors land in one place.",
+  "plainWords": {
+    "wrong": "Your Google listings share (760) 504-6444 but show no website, and f-con.us doesn't load.",
+    "cost": "A neighbor who wants to see your roofing work online before calling has no working website to look at from your Google listings.",
+    "fix": "If you have a website that works, add its link to the Google listing you want people to use."
+  },
   "signals": [
     {
       "id": "found",
