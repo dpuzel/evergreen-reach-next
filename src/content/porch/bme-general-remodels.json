@@ -7,13 +7,18 @@
   "generated": "2026-11-20",
   "prospectId": "1795193981666-tfdt4w8",
   "headline": "Neighbors already recommend you. Google hasn't met you yet.",
-  "summary": "BME General Remodels is an owner-run remodel shop in Lemon Grove, the kind of local shop neighbors pass along when they need kitchens, bathrooms, drywall, or painting. On Nextdoor you were named a Neighborhood Favorite in 2024 and again in 2025, and you've been answering neighbor requests, including a reply in February 2025. The biggest leftover is Google. We couldn't find a Google listing for BME General Remodels at all, so anyone who searches Google for a Lemon Grove remodeler finds other shops instead. A free Google Business Profile, set up as a service-area business so a home address stays private, would give that reputation a clear place to land. Your Nextdoor hours are already posted, 6 AM to 6 PM Monday through Friday, 6 AM to 4 PM Saturday, and closed Sunday, so those can carry over to Google once the listing is up. One smaller thing to settle first: the name shows up a few ways, BME General Remodels on the page, BME General Construction in your own story, and BME General remodels Inc in a reply. Picking one spelling before the listing goes up will keep the name consistent.",
+  "summary": "BME General Remodels is an owner-run remodel shop in Lemon Grove, the kind of local shop neighbors pass along when they need kitchens, bathrooms, drywall, or painting. On Nextdoor you were named a Neighborhood Favorite in 2024 and again in 2025, and you've been answering neighbor requests, including a reply in February 2025. The biggest leftover is Google. We couldn't find a Google listing for BME General Remodels at all, so anyone who searches Google for a Lemon Grove remodeler finds other shops instead. A free Google listing, set up as a service-area business so a home address stays private, would give that reputation a clear place to land. Your Nextdoor hours are already posted, 6 AM to 6 PM Monday through Friday, 6 AM to 4 PM Saturday, and closed Sunday, so those can carry over to Google once the listing is up. One smaller thing to settle first: the name shows up a few ways, BME General Remodels on the page, BME General Construction in your own story, and BME General remodels Inc in a reply. Picking one spelling before the listing goes up will keep the name consistent.",
+  "plainWords": {
+    "wrong": "We couldn't find a Google listing for BME General Remodels, even though neighbors on Nextdoor already recommend you.",
+    "cost": "A homeowner who hears your name and searches Google for a remodeler in Lemon Grove may not find you, and could hire another remodel shop instead.",
+    "fix": "Set up a free Google listing as a service-area business, so a home address stays private, and list Lemon Grove and the nearby areas you cover."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "out",
       "note": "When we searched Google's business listings for BME General Remodels in Lemon Grove, nothing came back for you. Other remodel shops showed up, but they were different businesses. Your Nextdoor page is clearly working, including Neighborhood Favorite nods in 2024 and 2025. Customers who aren't on Nextdoor have no way to find you.",
-      "next": "Set up a free Google Business Profile as a service-area business, so a home address stays private, and list Lemon Grove and the nearby areas you cover. Use the name you want to be known by, and pick categories that match the work you actually take on."
+      "next": "Set up a free Google listing as a service-area business, so a home address stays private, and list Lemon Grove and the nearby areas you cover. Use the name you want to be known by, and pick categories that match the work you actually take on."
     },
     {
       "id": "call",
