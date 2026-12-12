@@ -8,6 +8,11 @@
   "prospectId": "1795625949909-6wadzx2",
   "headline": "Your farm stay is easy to find. A few details could line up better.",
   "summary": "Farm Fun for Dogs is a farm-stay dog boarding shop in Jamul, the kind of place neighbors pass along by word of mouth. You were named a Nextdoor Neighborhood Favorite in 2024, and you already have a Google listing with photos and a few reviews, which is a strong start. As we looked around, we noticed a few small things that don't quite match from place to place. The phone number on Google is (949) 285-5286, while Nextdoor shows (619) 202-5415, and your own site lists two numbers. The website link on Nextdoor doesn't seem to lead to your site. And the tab title on your site can show up as a placeholder. None of this is a big deal. Lining it up would make it easier for a dog owner to reach you on the first try and feel good about leaving their pup with you.",
+  "plainWords": {
+    "wrong": "The phone number for Farm Fun for Dogs doesn't match from place to place: Google shows (949) 285-5286, Nextdoor shows (619) 202-5415, and your own site lists both 619-361-4964 and 949-285-5286.",
+    "cost": "A dog owner who wants to book a farm stay may call a different line depending on where they found you, and a call meant for you may not reach you.",
+    "fix": "Pick the one number you want people to call and use it on Google, Nextdoor and your site."
+  },
   "signals": [
     {
       "id": "found",
