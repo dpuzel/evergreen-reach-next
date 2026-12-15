@@ -1,8 +1,10 @@
 ---
 title: "What to do when Google shows inaccurate business hours"
 summary: "If Google says you're open when you're not, neighbors drive over to a locked door. Here's how to check your hours, fix them, and keep them right."
+metaTitle: "Google Showing the Wrong Business Hours? How to Fix It"
+metaDescription: "Google showing hours you don't keep? Here's how to check them, fix them, and stop Google from changing them back."
 date: "2026-10-04"
-updated: "2026-11-20"
+updated: "2026-12-14"
 topic: "Google listing"
 ---
 
@@ -69,5 +71,7 @@ The goal is simple. Wherever a neighbor looks, they get the same answer, and it'
 Search your own business on your phone, the way a customer would. Look at today's hours. Then look at the door.
 
 If they match, you're in good shape. If they don't, you just found the easiest fix on your whole listing, and the next neighbor who pulls into your lot will find you open.
+
+If the hours are only off on a holiday or a short winter week, our [guide to setting holiday hours on Google](/notes/set-your-holiday-hours-on-google) walks through those dates.
 
 If you'd rather not be the one keeping track, that's the kind of thing we keep an eye on. Hours are one of the lamps on a [Front Porch Report](/porch), right alongside whether your [photos still look like the place](/notes/why-your-google-photos-matter-more-than-you-think). Tell us the shop, and we'll take a look.

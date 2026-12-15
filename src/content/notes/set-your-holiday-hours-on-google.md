@@ -2,7 +2,7 @@
 title: "How to Set Holiday Hours on Google Business Profile"
 summary: "Step-by-step guide to adding Special hours on Google for Christmas, New Year's, and holidays, plus how to update shorter winter hours in 10 minutes."
 date: "2026-11-08"
-updated: "2026-11-30"
+updated: "2026-12-14"
 topic: "Google listing"
 ---
 
@@ -69,5 +69,7 @@ While you're there, glance at the rest of the card. If anything looks off, our n
 ## One thing to do this week
 
 Open your calendar, add every date between now and January 1 when your hours aren't normal, and put them on Google in one sitting. Then set a reminder two weeks before next year's Thanksgiving, so you're not starting from scratch.
+
+On a regular Tuesday, if Google still shows hours you don't keep, start with [what to do when Google shows the wrong hours](/notes/what-to-do-when-google-shows-the-wrong-hours).
 
 If you'd like to know how the rest of your shop looks from the outside, a [Front Porch Report](/porch) is free and plain. Hours honest is one of the six lamps we check, and [What we look at on a Front Porch walk](/notes/what-we-look-at-on-a-front-porch-walk) explains the rest.

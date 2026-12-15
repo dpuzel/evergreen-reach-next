@@ -13,7 +13,19 @@ export type NoteMeta = {
   image?: string;
 };
 
-export type Note = NoteMeta & { content: string };
+export type Note = NoteMeta & {
+  content: string;
+  /** Search / OG title. Falls back to `title` (the H1). */
+  metaTitle?: string;
+  /** Search / OG description. Falls back to `summary`. */
+  metaDescription?: string;
+};
+
+function parseOptionalLine(value: unknown): string | undefined {
+  if (typeof value !== "string") return undefined;
+  const trimmed = value.trim();
+  return trimmed || undefined;
+}
 
 const NOTES_DIR = path.join(process.cwd(), "src/content/notes");
 
@@ -48,8 +60,20 @@ function parseNote(filename: string): Note | null {
     pinned: data.pinned === true,
     updated: isIsoDate(data.updated) ? data.updated : undefined,
     image: parseShareImage(data.image),
+    metaTitle: parseOptionalLine(data.metaTitle),
+    metaDescription: parseOptionalLine(data.metaDescription),
     content: content.trim(),
   };
+}
+
+export function notePageTitle(note: Pick<Note, "title" | "metaTitle">) {
+  return note.metaTitle || note.title;
+}
+
+export function notePageDescription(
+  note: Pick<Note, "summary" | "metaDescription">,
+) {
+  return note.metaDescription || note.summary;
 }
 
 function toMeta(note: Note): NoteMeta {

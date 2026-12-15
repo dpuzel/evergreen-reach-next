@@ -10,6 +10,8 @@ import {
   getNotes,
   getRelatedNotes,
   noteLastmod,
+  notePageDescription,
+  notePageTitle,
   noteShareImage,
 } from "@/lib/notes";
 
@@ -34,10 +36,12 @@ export async function generateMetadata({
   const imagePath = noteShareImage(note);
   const imageUrl = absoluteUrl(imagePath);
   const modified = noteLastmod(note);
+  const pageTitle = notePageTitle(note);
+  const pageDescription = notePageDescription(note);
 
   return {
-    title: note.title,
-    description: note.summary,
+    title: note.metaTitle ? { absolute: pageTitle } : note.title,
+    description: pageDescription,
     alternates: {
       canonical: `${fieldNotes.path}/${note.slug}`,
       types: {
@@ -45,8 +49,8 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      title: `${note.title} • Evergreen Reach`,
-      description: note.summary,
+      title: note.metaTitle ? pageTitle : `${note.title} • Evergreen Reach`,
+      description: pageDescription,
       url,
       type: "article",
       publishedTime: note.date,
@@ -62,8 +66,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${note.title} • Evergreen Reach`,
-      description: note.summary,
+      title: note.metaTitle ? pageTitle : `${note.title} • Evergreen Reach`,
+      description: pageDescription,
       images: [imageUrl],
     },
   };
