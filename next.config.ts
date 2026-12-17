@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/notes/how-to-set-holiday-hours-on-google-business-profile",
+        destination: "/notes/set-your-holiday-hours-on-google",
+        permanent: true,
+      },
+      {
         source: "/p/:slug/n",
         destination: porchWithUtm("nudge"),
         permanent: true,

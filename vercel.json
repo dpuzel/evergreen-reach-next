@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/notes/how-to-set-holiday-hours-on-google-business-profile",
+      "destination": "/notes/set-your-holiday-hours-on-google",
+      "statusCode": 308
+    },
+    {
       "source": "/p/:slug/n",
       "destination": "https://www.evergreen-reach.com/porch/:slug?utm_source=email&utm_medium=nudge&utm_campaign=porch",
       "statusCode": 308

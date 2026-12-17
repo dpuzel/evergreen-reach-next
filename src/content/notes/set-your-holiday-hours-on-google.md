@@ -2,15 +2,23 @@
 title: "How to Set Holiday Hours on Google Business Profile"
 summary: "Step-by-step guide to adding Special hours on Google for Christmas, New Year's, and holidays, plus how to update shorter winter hours in 10 minutes."
 date: "2026-11-08"
-updated: "2026-12-14"
+updated: "2026-12-17"
 topic: "Google listing"
 ---
 
 Between now and New Year's, a lot of local shops close early, close for a day, or open late. Google doesn't know any of that unless you tell it.
 
-So on the day before Thanksgiving, somebody searches your shop, sees your regular hours, and drives over. The door is locked. They don't call it a holiday. They call it a shop that can't keep its hours straight.
+So on Christmas Eve, somebody searches your shop, sees your regular hours, and drives over. The door is locked. They don't call it a holiday. They call it a shop that can't keep its hours straight.
 
-The fix takes about ten minutes, and you can do it all at once, today, for the whole season.
+The fix takes about ten minutes, and you can do it all at once, today, for what's left of the season.
+
+## The short version
+
+1. Write down the days between now and New Year's when your hours won't be normal: Christmas Eve, Christmas, New Year's Eve, and New Year's Day.
+2. Add each of those days as special hours on your Google listing, either closed or with the hours you'll keep.
+3. Search your shop on your phone when you're done, and check it once more on the morning of the holiday.
+
+The rest of this note walks through each part.
 
 ## Regular hours and special hours are two different things
 
@@ -37,16 +45,14 @@ One small catch: special hours only show if your listing is set to open with mai
 
 ## Which dates to add
 
-Sit down with a calendar and go through the season once. For most shops around here, that's some mix of:
+Sit down with a calendar and go through what's left of the season once. For most shops around here, that means these four days:
 
-- Wednesday, November 25, if you close early before Thanksgiving
-- Thursday, November 26, Thanksgiving
-- Friday, November 27, Black Friday, if you're open different hours that day
-- Saturday, November 28, Small Business Saturday, if you're open different hours that day
 - Thursday, December 24, Christmas Eve
 - Friday, December 25, Christmas
 - Thursday, December 31, New Year's Eve
 - Friday, January 1, New Year's Day
+
+If you're closing early or opening late on any of those days, add it with the hours you'll actually keep. And if you already set Thanksgiving and the days around it back in November, nice work. Those have come and gone, and Google went back to your normal week on its own.
 
 Here's one people skip: if you're open your normal hours on a holiday, add that day anyway with your normal hours. Google suggests this too. It tells a customer you actually looked, instead of leaving them to guess whether you forgot.
 
@@ -62,9 +68,9 @@ And if your hours are different on the door, on your website, or on your Faceboo
 
 ## A quick check when you're done
 
-Search your shop name on your phone, the way a customer would. Tap on your hours. Look again around the 20th to make sure Thanksgiving shows the way you set it.
+Search your shop name on your phone, the way a customer would. Tap on your hours. Look again on the morning of the holiday to make sure the day shows the way you set it.
 
-While you're there, glance at the rest of the card. If anything looks off, our note on [what to do when Google shows the wrong hours](/notes/what-to-do-when-google-shows-the-wrong-hours) walks through fixing it. (Sometimes Google gets it more wrong than hours and shows a shop as closed when it isn't. That one gets its own note next month.)
+While you're there, glance at the rest of the card. If anything looks off, our note on [what to do when Google shows the wrong hours](/notes/what-to-do-when-google-shows-the-wrong-hours) walks through fixing it. (Sometimes Google gets it more wrong than hours and shows a shop as closed when it isn't. Our note [Google says you're closed. You're not. Now what?](/notes/google-says-youre-closed) walks through that.)
 
 ## One thing to do this week
 
