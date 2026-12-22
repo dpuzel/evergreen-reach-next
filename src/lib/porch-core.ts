@@ -130,6 +130,19 @@ export function scoreLine(report: PorchReport) {
   return parts.join(" · ") || "Not scored yet";
 }
 
+/** Bare hostnames in JSON become relative /porch/{host} links. Prefix https when the scheme is missing. */
+export function porchWebsiteHref(website?: string): string | undefined {
+  const trimmed = website?.trim() ?? "";
+  if (!trimmed) return undefined;
+  if (/^[a-z][a-z0-9+.-]*:/i.test(trimmed)) return trimmed;
+  if (trimmed.startsWith("//")) return `https:${trimmed}`;
+  return `https://${trimmed}`;
+}
+
+export function porchWebsiteLabel(website?: string): string {
+  return (website?.trim() ?? "").replace(/^https?:\/\//i, "");
+}
+
 export function formatPorchDate(iso: string) {
   const [year, month, day] = iso.split("-").map(Number);
   if (!year || !month || !day) return iso;

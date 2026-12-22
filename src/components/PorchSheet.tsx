@@ -8,6 +8,8 @@ import {
   SIGNAL_COPY,
   formatPorchDate,
   plainWordsFor,
+  porchWebsiteHref,
+  porchWebsiteLabel,
   scoreLine,
   type PorchReport,
 } from "@/lib/porch-core";
@@ -23,6 +25,7 @@ export function PorchSheet({
 }) {
   const TitleTag = embedded ? "h2" : "h1";
   const plain = plainWordsFor(report);
+  const websiteHref = porchWebsiteHref(report.website);
   const mailto = `mailto:${site.email}?subject=${encodeURIComponent(
     `Front Porch · ${report.business || "your shop"}`,
   )}`;
@@ -52,16 +55,16 @@ export function PorchSheet({
             {formatPorchDate(report.generated)}
           </time>
         </p>
-        {(report.phone || report.website) && (
+        {(report.phone || websiteHref) && (
           <p className="mt-2 text-sm text-sage/70">
             {report.phone}
-            {report.phone && report.website ? " · " : ""}
-            {report.website ? (
+            {report.phone && websiteHref ? " · " : ""}
+            {websiteHref ? (
               <a
-                href={report.website}
+                href={websiteHref}
                 className="underline decoration-sage/30 underline-offset-4 hover:text-cream"
               >
-                {report.website.replace(/^https?:\/\//, "")}
+                {porchWebsiteLabel(report.website)}
               </a>
             ) : null}
           </p>
