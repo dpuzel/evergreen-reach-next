@@ -1,30 +1,35 @@
 {
   "slug": "amor-mi-vida-farm",
   "business": "Amor Mi Vida Farm",
-  "town": "Ramona, CA",
+  "town": "Ramona",
   "phone": "(760) 445-2673",
-  "generated": "2026-09-16",
+  "generated": "2026-12-26",
   "prospectId": "1789615684493-o2em7eh",
-  "headline": "Yelp says Friday through Sunday 10 to 6. The chamber still says Friday 2 to 6.",
-  "summary": "This is a real family farmstand at 18585 Oak Ridge Lane in Ramona. Chris already shows up as the farmer. Yelp is claimed, 5.0 from four notes, updated this month, with about 22 photos. The phone is (760) 445-2673. Facebook this week prints amormividafarm@gmail.com. There is no shop site that loads. Yelp prints Friday through Sunday 10 to 6. The Ramona Chamber prints Friday 2 to 6, Saturday and Sunday 9 to 2. Instagram has printed 10 to 5:30 and open till dark. A neighbor with a honey run can show up Friday at noon to a stand that is not open yet, or Saturday at 3:00 to a door that already closed.",
+  "headline": "Google says Friday to Sunday 10 to 6. The chamber listing says something different.",
+  "summary": "This is a real family farmstand in Ramona, and the phone is on Yelp, Facebook, and the chamber. When we looked, Google and your Linktree said Friday to Sunday 10 to 6, while chamberofcommerce.com printed Friday 12 to 4, Saturday closed, Sunday 9 to 4. The website Google lists, amormividafarm.net, still does not load. Someone planning a weekend stop for honey or jam can read the chamber hours and show up when the stand isn't open, or tap the website link and hit an error.",
+  "plainWords": {
+    "wrong": "When we looked, Google and your Linktree said Friday to Sunday 10 to 6, while chamberofcommerce.com printed Friday 12 to 4, Saturday closed, Sunday 9 to 4. The website Google lists, amormividafarm.net, still does not load.",
+    "cost": "Someone planning a weekend stop for honey or jam can read the chamber hours and show up when the stand isn't open, or tap the website link and hit an error.",
+    "fix": "Ask the chamber to use the same weekend hours as Google and your Linktree, and update or remove the website link that does not load."
+  },
   "signals": [
     {
       "id": "found",
       "lamp": "lit",
-      "note": "You show up for a farmstand in Ramona. Yelp is claimed, 5.0 from four reviews, with 22 photos. Facebook and Instagram are alive. A neighbor looking for honey, jam, or a hello to the alpacas can find you. Chamber listings still point at amormividafarm.net. That domain did not resolve this week.",
-      "next": "Keep the category farmstand in Ramona. Take the leftover .net off the chamber card."
+      "note": "You show up for a farmstand in Ramona. Yelp is claimed, 5.0 from four reviews, with 22 photos. Facebook and Instagram are alive. A neighbor looking for honey, jam, or a hello to the alpacas can find you.",
+      "next": "Keep the category farmstand in Ramona."
     },
     {
       "id": "call",
       "lamp": "lit",
-      "note": "The number (760) 445-2673 is consistent on Yelp, Facebook, and the chamber. Facebook this week prints amormividafarm@gmail.com. Call is how people actually ask if the stand is open. That door works.",
-      "next": "Keep that number and that inbox on every listing. Do not add a second one."
+      "note": "The number (760) 445-2673 is consistent on Yelp, Facebook, and the chamber. Call is how people actually ask if the stand is open. That door works.",
+      "next": "Keep that number on every listing. Do not add a second one."
     },
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "Yelp prints Friday through Sunday 10 to 6, Monday through Thursday closed. The Ramona Chamber prints Friday 2 to 6, Saturday and Sunday 9 to 2. Instagram has printed Friday through Sunday 10 to 5:30, and also open today 10 till dark. Another chamber card still prints Friday 12 to 4 and Saturday closed. Four Saturday stories is how a neighbor drives to Oak Ridge after the stand is locked.",
-      "next": "Write one hour card, including Friday open and Saturday close. Copy it to Google, Yelp, Instagram, and the chamber the same morning."
+      "note": "When we looked, Google and Linktree said Friday to Sunday 10 to 6. chamberofcommerce.com printed Friday 12 to 4, Saturday closed, Sunday 9 to 4.",
+      "next": "Write one weekend hour card. Ask the chamber to match Google and your Linktree."
     },
     {
       "id": "photos",
@@ -35,14 +40,14 @@
     {
       "id": "site",
       "lamp": "out",
-      "note": "There is no shop site that loads this week. Neighbors find the stand on Facebook, Instagram, and Yelp. Chamber listings still print amormividafarm.net. It did not resolve. No site is a missing front door, not a small rot.",
-      "next": "A simple one-pager is enough: phone, 18585 Oak Ridge Lane, weekend hours, and three photos of the stand. Instagram can stay. It should not be the only door."
+      "note": "Google now lists amormividafarm.net, and that domain still does not load. Neighbors find the stand on Facebook, Instagram, and Yelp. A website link that does not load is a broken front door, not a small rot.",
+      "next": "Update or remove the website link on Google. A simple one-pager is enough: phone, weekend hours, and three photos of the stand."
     },
     {
       "id": "nap",
       "lamp": "dim",
-      "note": "Street and phone line up: 18585 Oak Ridge Ln, Ramona, CA 92065, (760) 445-2673. The leak is the rest. Four hour cards. A leftover website that is not the shop. That is how a listing starts to look unclaimed even when the stand is busy.",
-      "next": "Put 18585 Oak Ridge Lane, 445-2673, and one weekend card on Google and the chamber. Hide the leftover .net. Street and phone are already doing their job."
+      "note": "Name and phone line up. The leak is the rest. The chamber hours differ from Google and Linktree, and the listed website does not load. That is how a listing starts to look unclaimed even when the stand is busy.",
+      "next": "Put one weekend card on Google and the chamber. Update or remove the website link that does not load."
     }
   ]
 }
