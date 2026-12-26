@@ -1,13 +1,18 @@
 {
   "slug": "awning-products-unlimited",
   "business": "Awning Products Unlimited",
-  "town": "Santee, CA",
+  "town": "Santee",
   "website": "https://www.awningproductssd.com/",
   "phone": "(619) 562-2805",
-  "generated": "2026-09-18",
+  "generated": "2026-12-26",
   "prospectId": "1789753217015-scj0ge4",
-  "headline": "The shop says close at 4:00. Yelp still says 5:00.",
-  "summary": "This is a real family awning shop at 8540 Ablette Road in Santee. Tom Baldwin already shows up as sales. Marion Bibbey already shows up on the filings. The live site this week prints office (619) 562-2805, sales (619) 990-9537, awningproductssd@gmail.com, and Tom@awningproductssd.com. Business hours on the shop are Monday through Friday 7 to 4. Yelp is unclaimed, 5.0 from one review, updated this month, and prints 7:30 to 5. Unilocal still prints 8 to 8 on weeknights and points at awningproductsunlimited.com, a domain that does not load. The Contact page still offers opt-out at awningproducts@sbcglobal.net. A neighbor with a patio cover can show up at 4:15 to a bay that already locked, or mail a leftover SBC box.",
+  "headline": "Your site says close at 4:00. Google now says 3:00.",
+  "summary": "This is a real family awning shop in Santee. The site prints office (619) 562-2805, sales (619) 990-9537, and the shop inboxes. Your site says Monday to Friday 7 to 4, but when we looked, Google printed a 3:00 PM close, with Tuesday opening at 7:30. Google's phone, (619) 548-8919, is neither the office nor the sales number on your site. The homepage still shows \"Slide title\" and \"Write your caption here.\" Someone planning an awning quote can call the number on Google, or plan around a 3:00 close, and reach something different from what your site says.",
+  "plainWords": {
+    "wrong": "Your site says Monday to Friday 7 to 4, but when we looked, Google printed a 3:00 PM close, with Tuesday opening at 7:30. Google's phone, (619) 548-8919, is neither the office nor the sales number on your site. Your homepage also still shows \"Slide title\" and \"Write your caption here.\"",
+    "cost": "Someone planning an awning quote can call the number on Google, or plan around a 3:00 close, and reach something different from what your site says.",
+    "fix": "Update Google so its hours and phone match your site, and replace the placeholder captions on the homepage."
+  },
   "signals": [
     {
       "id": "found",
@@ -18,32 +23,32 @@
     {
       "id": "call",
       "lamp": "dim",
-      "note": "Office (619) 562-2805 and sales (619) 990-9537 are on the live home and Contact pages this week, with awningproductssd@gmail.com and Tom@awningproductssd.com. Those doors work. The same Contact page still points opt-out and accessibility mail at awningproducts@sbcglobal.net. The homepage still carries a leftover mailto for sales@awning-products.com. A leftover SBC box is how a quote never arrives.",
-      "next": "Keep the two shop inboxes you actually read. Take sbcglobal and sales@awning-products.com off the live pages."
+      "note": "Office (619) 562-2805 and sales (619) 990-9537 are on the site, with the shop inboxes. Those doors work. Google's phone is now (619) 548-8919, which is neither the office (619) 562-2805 nor sales (619) 990-9537 on the site. The contact page still points opt-out mail at the leftover SBC address.",
+      "next": "Update the Google phone to match the site. Take the leftover SBC address off the Contact page."
     },
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "The shop prints Monday through Friday 7 to 4. Yelp and MapQuest print 7:30 to 5, Saturday closed. Unilocal still prints 8 to 8 Monday through Thursday and 8 to 5 on Friday. Three weekday stories is how a neighbor drives to Ablette after the door is locked.",
-      "next": "Write one hour card, including Saturday closed. Copy it to Google, Yelp, and Unilocal the same morning."
+      "note": "Your site says Monday to Friday 7 to 4. When we looked, Google printed a close at 3:00 PM, with Tuesday opening at 7:30 and the other weekdays at 7:00.",
+      "next": "Update Google so its hours match your site."
     },
     {
       "id": "photos",
       "lamp": "dim",
-      "note": "The work is on the Gallery: Burger Lounge, Phil's BBQ, Island Prime, Don Chido. The homepage carousel still says Slide title and Write your caption here. Yelp has no photo gallery this week. A first-time neighbor cannot clearly see this year's residential patio the way a homeowner would need.",
-      "next": "Put four current photos on Google: the Ablette bay, a storefront this year, a residential patio, and a graphic you actually printed."
+      "note": "The work is on the Gallery: Burger Lounge, Phil's BBQ, Island Prime, Don Chido. The homepage still shows 'Slide title' and 'Write your caption here'. A first-time neighbor cannot clearly see this year's residential patio the way a homeowner would need.",
+      "next": "Replace the placeholder captions on the homepage. Put four current photos on Google: the shop bay, a storefront this year, a residential patio, and a graphic you actually printed."
     },
     {
       "id": "site",
       "lamp": "dim",
-      "note": "awningproductssd.com loads and belongs to you. Street, both phones, both shop inboxes, and Monday through Friday 7 to 4 are there. Unilocal still points at awningproductsunlimited.com, which does not resolve this week. The live pages still carry leftover placeholder captions and a leftover SBC inbox. The brochure is alive. The leftover domain is not.",
-      "next": "Put Suite B, one hour card, and the two shop inboxes above the fold. Take awningproductsunlimited.com off Unilocal. Hide the leftover SBC line."
+      "note": "awningproductssd.com loads and belongs to you. Both phones, the shop inboxes, and Monday to Friday 7 to 4 are there. The homepage still shows 'Slide title' and 'Write your caption here'. The Contact page still points opt-out mail at the leftover SBC address.",
+      "next": "Replace the placeholder captions. Hide the leftover SBC line."
     },
     {
       "id": "nap",
       "lamp": "dim",
-      "note": "Street and office phone line up: 8540 Ablette Road, Santee, CA 92071, (619) 562-2805. Filings print Suite B. The Contact page and Yelp drop the suite. Unilocal keeps Ablette and a dead domain. A missing suite is how a neighbor walks the wrong bay on the lot.",
-      "next": "Put 8540 Ablette Road, Suite B, on Google, Yelp, and the Contact page. Hide the leftover domain."
+      "note": "Name and office phone line up on the site. When we looked, Google's phone was different from both numbers on the site. That is how a listing starts to look unclaimed even when the shop is busy.",
+      "next": "Update the Google phone to match the site."
     }
   ]
 }
