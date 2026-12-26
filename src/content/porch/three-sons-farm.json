@@ -1,13 +1,18 @@
 {
   "slug": "three-sons-farm",
   "business": "Three Sons Farm",
-  "town": "Ramona, CA",
+  "town": "Ramona",
   "website": "https://threesonsfarm.org/",
   "phone": "(760) 685-4873",
-  "generated": "2026-09-16",
+  "generated": "2026-12-26",
   "prospectId": "1789615686988-wivf78j",
   "headline": "The shop says call for a pickup. Yahoo still says open 24 hours.",
-  "summary": "This is a real family farm at 2148 Robertson Street in Ramona. Christopher, Michael, and Nicholas already show up in the story. Yelp is claimed, 5.0 from five notes, including May 22 2026. The phone is (760) 685-4873. The Delivery page this week prints jaquez@threesonsfarm.org, pickup by appointment, and Friday delivery 9 to 3. Yahoo, Yelp, and MapQuest still print open 24 hours. A neighbor looking for pasture eggs can drive to Robertson Street at midnight, or never call, for a farm that asks you to set a time.",
+  "summary": "This is a real family farm in Ramona, and the phone and the inbox are on the site. Your site says call to set up a pick-up appointment. When we looked, Yahoo still said open 24 hours every day, even though its own blurb says by appointment. Google has no hours. Someone looking for eggs can read \"open 24 hours\" and drive over without calling first, when your farm asks people to set a pick-up time.",
+  "plainWords": {
+    "wrong": "Your site says to call to set up a pick-up appointment, but when we looked, Yahoo still said open 24 hours every day, even though its own blurb says by appointment.",
+    "cost": "Someone looking for eggs can read \"open 24 hours\" and drive over without calling first, when your farm asks people to set a pick-up time.",
+    "fix": "Ask Yahoo to change its hours to pick-up by appointment, to match your site and its own blurb."
+  },
   "signals": [
     {
       "id": "found",
@@ -18,32 +23,32 @@
     {
       "id": "call",
       "lamp": "lit",
-      "note": "The number (760) 685-4873 is consistent on the shop, Yelp, CAFF, and UCSD. The Delivery page this week prints jaquez@threesonsfarm.org. Call is how people actually book a pickup. That door works.",
+      "note": "The number (760) 685-4873 is on the shop, and the site prints the inbox. Call is how people actually book a pickup. That door works.",
       "next": "Keep that number and that inbox on every listing. Do not add a second one."
     },
     {
       "id": "hours",
       "lamp": "dim",
-      "note": "The shop says pickup by appointment and Friday delivery 9 to 3. Cardiff market is Saturday 10 to 2. Leucadia market is Sunday 10 to 2. Yahoo, Yelp, and MapQuest still print open 24 hours. A 24-hour card is how a neighbor drives to a farm gate that is not a walk-in stand.",
-      "next": "Write one hour card: pickup by appointment, Friday delivery 9 to 3. Copy it to Google, Yelp, and Yahoo the same morning. If 24 hours is not the door, say appointment."
+      "note": "Your site says call to set up a pick-up appointment. When we looked, Yahoo printed open 24 hours every day, and its own blurb says by appointment. Google has no hours.",
+      "next": "Write one hour card: pick-up by appointment. Ask Yahoo to match it, and add it to Google."
     },
     {
       "id": "photos",
       "lamp": "dim",
       "note": "The work is the pasture. Yelp has about 10 photos. The site is a cart more than a gallery. A first-time neighbor cannot clearly see this week's eggs and birds the way a farmstand would need.",
-      "next": "Put four current photos on Google: the birds on pasture, a carton of eggs, a Friday delivery, and the Robertson Street pin."
+      "next": "Put four current photos on Google: the birds on pasture, a carton of eggs, a delivery, and the farm stand."
     },
     {
       "id": "site",
       "lamp": "dim",
-      "note": "threesonsfarm.org loads and belongs to you. Delivery, pickup by appointment, the phone, and the inbox are there. Hours are not above the fold. The Our Farm page still says the sons joined 4-H 12 years ago on a farm established in 2013. The cart is alive. The leftover 24-hour listings are not.",
-      "next": "Put the phone, appointment pickup, Friday delivery, and 2148 Robertson Street above the fold. Take open 24 hours off Yelp and Yahoo."
+      "note": "threesonsfarm.org loads and belongs to you. Delivery, pickup by appointment, the phone, and the inbox are there. Hours are not above the fold. The Our Farm page still says the sons joined 4-H 12 years ago on a farm established in 2013.",
+      "next": "Put the phone and appointment pickup above the fold. Ask Yahoo to take open 24 hours off its listing."
     },
     {
       "id": "nap",
       "lamp": "dim",
-      "note": "Street and phone line up: 2148 Robertson St, Ramona, CA 92065, (760) 685-4873. The leak is the week. Directories keep the street and print 24 hours. That is how a listing starts to look like a walk-in even when the farm asks you to call first.",
-      "next": "Keep 2148 Robertson Street. Change the public week to appointment pickup. Street and phone are already doing their job."
+      "note": "Name and phone line up. The leak is the week. When we looked, Yahoo still printed open 24 hours. That is how a listing starts to look like a walk-in even when the farm asks you to call first.",
+      "next": "Change the public week to appointment pickup. Name and phone are already doing their job."
     }
   ]
 }
