@@ -182,7 +182,7 @@ export function Contact() {
                   <input
                     type="hidden"
                     name="_subject"
-                    value="New Website Lead — Evergreen Reach"
+                    value="New website lead from Evergreen Reach"
                   />
                   <input
                     type="text"

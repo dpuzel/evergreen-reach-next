@@ -17,7 +17,7 @@ export const shareImage = {
   path: "/og-image.jpg",
   width: 1200,
   height: 630,
-  alt: "Evergreen Reach — digital care for small and rural businesses",
+  alt: "Evergreen Reach: digital care for small and rural businesses",
 } as const;
 
 /** Homepage canonical is the host with no trailing slash, matching sitemap loc. */

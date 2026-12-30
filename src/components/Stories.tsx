@@ -33,7 +33,7 @@ export function Stories() {
                 {q.text}
               </p>
               <footer className="text-sm text-sage">
-                — Business owner{" "}
+                Business owner{" "}
                 <span className="text-sage/50">(early conversation)</span>
               </footer>
             </Reveal>
