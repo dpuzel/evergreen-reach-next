@@ -31,8 +31,8 @@ export function Story() {
               Here&apos;s the thing: we&apos;re not trying to be another
               marketing agency. That&apos;s not the vision. Evergreen Reach is
               about being the reliable digital caretaker for businesses who
-              don&apos;t have time or know-how to handle their Google Business
-              Profile, basic website upkeep, and keeping an eye on how they
+              don&apos;t have time or know-how to handle their Google listing,
+              basic website upkeep, and keeping an eye on how they
               show up online.
             </p>
             <p>

@@ -71,7 +71,7 @@ export const servicesIntro =
 
 export const services = [
   {
-    title: "Google Business Profile",
+    title: "Google listing",
     tag: "Every plan",
     description:
       "Your Google listing is usually the first thing people nearby see. We keep it honest and current, not half-finished or forgotten.",
@@ -79,7 +79,7 @@ export const services = [
       "We help you claim it if it isn't yet, then keep your hours, phone, and address right.",
       "Current photos, plus a post when something real happens.",
       "Leftover pins and wrong details we spot get cleaned up, or flagged to Google when they aren't yours to change.",
-      "A short note each month on what we checked and changed.",
+      "Monthly Watch Report: Each month, we send you a one-page sheet, in plain words, showing what we checked, what we fixed, and what we caught.",
     ],
     icon: "map" as const,
   },
@@ -104,7 +104,7 @@ export const services = [
     items: [
       "On every plan, we keep an eye out for wrong hours, stray listings, and old addresses.",
       "On Premium Care, each month we tell you about one thing we caught before you did, and what we did about it.",
-      "Once a quarter on Premium Care, we take a real look at what's working, as a half-hour call or a one-page sheet.",
+      "Once a quarter on Premium Care, we take a real look at what's working and send you a short written review you can read on a break.",
     ],
     icon: "chart" as const,
   },
@@ -129,7 +129,7 @@ export const steps = [
   {
     num: "04",
     title: "Simple check-ins",
-    body: "A plain note each month on what we tended. Not a strategy deck. Email us anytime. On Premium Care, you can text us too.",
+    body: "Each month we send a Monthly Watch Report on what we tended. Not a strategy deck. Email us anytime. On Premium Care, you can text us too.",
   },
 ] as const;
 

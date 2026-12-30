@@ -30,21 +30,21 @@ export const metadata: Metadata = {
     template: "%s • Evergreen Reach",
   },
   description:
-    "We're not another marketing agency. Evergreen Reach is the reliable digital caretaker for small and rural businesses — Google Business Profile, website care, and local visibility. Practical help from people who show up.",
+    "We're not another marketing agency. Evergreen Reach is the reliable digital caretaker for small and rural businesses. Google listing, website care, and local visibility. Practical help from people who show up.",
   applicationName: "Evergreen Reach",
   authors: [{ name: "Evergreen Reach", url: homeUrl }],
   creator: "Evergreen Reach",
   publisher: "Evergreen Reach",
   category: "business",
   keywords: [
-    "Google Business Profile management",
+    "Google listing management",
     "website maintenance",
     "local SEO",
     "rural business marketing",
     "small business digital care",
     "Evergreen Reach",
     "Field Notes",
-    "Google Business Profile for rural businesses",
+    "Google listing for rural businesses",
   ],
   alternates: {
     canonical: "/",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Evergreen Reach • Digital Care for Small & Rural Businesses",
     description:
-      "Practical digital care for small and rural businesses. Google Business Profile, website upkeep, and getting more local eyes on you — no agency fluff.",
+      "Practical digital care for small and rural businesses. Google listing, website upkeep, and getting more local eyes on you. No agency fluff.",
     url: homeUrl,
     siteName: "Evergreen Reach",
     locale: "en_US",

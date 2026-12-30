@@ -88,7 +88,15 @@ function AddOnPrice({ addOn }: { addOn: AddOn }) {
   );
 }
 
-function AddOnCard({ addOn, delay }: { addOn: AddOn; delay: 0 | 1 | 2 }) {
+function AddOnCard({
+  addOn,
+  delay,
+  hideName = false,
+}: {
+  addOn: AddOn;
+  delay: 0 | 1 | 2;
+  hideName?: boolean;
+}) {
   const afterLines = !addOn.after
     ? []
     : typeof addOn.after === "string"
@@ -100,7 +108,9 @@ function AddOnCard({ addOn, delay }: { addOn: AddOn; delay: 0 | 1 | 2 }) {
       delay={delay}
       className="plan-card glass relative flex h-full flex-col rounded-2xl p-8"
     >
-      <p className="mb-1 text-sm font-medium text-sage">{addOn.name}</p>
+      {hideName ? null : (
+        <p className="mb-1 text-sm font-medium text-sage">{addOn.name}</p>
+      )}
       <AddOnPrice addOn={addOn} />
       <p className="mb-7 text-sm leading-relaxed text-cream-dim">{addOn.blurb}</p>
       <ul
@@ -220,15 +230,24 @@ export default function PlansPage() {
               ))}
           </div>
 
-          <div className="mt-6 grid items-stretch gap-6 md:grid-cols-3">
-            {addOns
-              .filter((addOn) => addOn.secondary)
-              .map((addOn) => (
-                <div key={addOn.name} className="md:col-start-2">
-                  <AddOnCard addOn={addOn} delay={0} />
-                </div>
-              ))}
-          </div>
+          {addOns.some((addOn) => addOn.secondary) ? (
+            <div className="mt-16">
+              <Reveal className="mx-auto mb-8 max-w-2xl text-center">
+                <h3 className="font-display text-2xl font-semibold tracking-tight text-cream sm:text-3xl">
+                  {addOns.find((addOn) => addOn.secondary)?.name}
+                </h3>
+              </Reveal>
+              <div className="grid items-stretch gap-6 md:grid-cols-3">
+                {addOns
+                  .filter((addOn) => addOn.secondary)
+                  .map((addOn) => (
+                    <div key={addOn.name} className="md:col-start-2">
+                      <AddOnCard addOn={addOn} delay={0} hideName />
+                    </div>
+                  ))}
+              </div>
+            </div>
+          ) : null}
 
           <Reveal>
             <p className="mx-auto mt-10 max-w-2xl text-center text-sm leading-relaxed text-sage/80">
