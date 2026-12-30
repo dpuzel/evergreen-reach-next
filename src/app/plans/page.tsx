@@ -10,11 +10,22 @@ import {
   plansPath,
   shareOpenGraphImages,
   site,
+  type AddOn,
 } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Plans",
   description: plansPage.intro,
+  keywords: [
+    "Google listing management",
+    "website maintenance",
+    "local SEO",
+    "rural business marketing",
+    "small business digital care",
+    "Evergreen Reach",
+    "Field Notes",
+    "Google listing for rural businesses",
+  ],
   alternates: { canonical: plansPath },
   openGraph: {
     title: "Plans • Evergreen Reach",
@@ -24,6 +35,93 @@ export const metadata: Metadata = {
     images: shareOpenGraphImages,
   },
 };
+
+function FeatureItem({ text }: { text: string }) {
+  const leads = ["Review-Request Kit", "Monthly Watch Report"];
+  for (const lead of leads) {
+    const prefix = `${lead}: `;
+    if (text.startsWith(prefix)) {
+      return (
+        <li>
+          <span>
+            <span className="font-medium text-cream">{lead}:</span>{" "}
+            {text.slice(prefix.length)}
+          </span>
+        </li>
+      );
+    }
+  }
+  return <li>{text}</li>;
+}
+
+function AddOnPrice({ addOn }: { addOn: AddOn }) {
+  if (addOn.priceAsk) {
+    return (
+      <div className="mb-2">
+        <span className="font-display text-4xl font-semibold text-cream">
+          Ask us
+        </span>
+      </div>
+    );
+  }
+
+  if (addOn.price != null) {
+    return (
+      <div className="mb-2 flex flex-wrap items-baseline gap-x-1.5 gap-y-1">
+        <span className="font-display text-4xl font-semibold text-cream">
+          ${addOn.price}
+        </span>
+        {addOn.priceCaption ? (
+          <span className="text-sm text-cream-dim">{addOn.priceCaption}</span>
+        ) : null}
+      </div>
+    );
+  }
+
+  return (
+    <div className="mb-2 flex items-baseline gap-1.5">
+      <span className="text-sm text-cream-dim">from</span>
+      <span className="font-display text-4xl font-semibold text-cream">
+        ${addOn.priceFrom}
+      </span>
+    </div>
+  );
+}
+
+function AddOnCard({ addOn, delay }: { addOn: AddOn; delay: 0 | 1 | 2 }) {
+  const afterLines = !addOn.after
+    ? []
+    : typeof addOn.after === "string"
+      ? [addOn.after]
+      : addOn.after;
+
+  return (
+    <Reveal
+      delay={delay}
+      className="plan-card glass relative flex h-full flex-col rounded-2xl p-8"
+    >
+      <p className="mb-1 text-sm font-medium text-sage">{addOn.name}</p>
+      <AddOnPrice addOn={addOn} />
+      <p className="mb-7 text-sm leading-relaxed text-cream-dim">{addOn.blurb}</p>
+      <ul
+        className={`check-list flex-grow space-y-3 text-sm leading-relaxed text-cream-muted${afterLines.length ? " mb-6" : ""}`}
+      >
+        {addOn.features.map((f) => (
+          <li key={f}>{f}</li>
+        ))}
+      </ul>
+      {afterLines.length ? (
+        <div className="space-y-3">
+          {afterLines.map((line) => (
+            <p key={line} className="text-sm leading-relaxed text-sage/80">
+              {line}
+            </p>
+          ))}
+        </div>
+      ) : null}
+    </Reveal>
+  );
+}
 
 export default function PlansPage() {
   return (
@@ -68,7 +166,7 @@ export default function PlansPage() {
                   </p>
                   <ul className="check-list flex-grow space-y-3 text-sm leading-relaxed text-cream-muted">
                     {plan.features.map((f) => (
-                      <li key={f}>{f}</li>
+                      <FeatureItem key={f} text={f} />
                     ))}
                   </ul>
                 </div>
@@ -77,9 +175,17 @@ export default function PlansPage() {
           </div>
 
           <Reveal>
-            <p className="mx-auto mt-10 max-w-2xl text-center text-sm leading-relaxed text-sage/80">
-              {plansPage.underCards}
-            </p>
+            <div className="mx-auto mt-10 max-w-2xl text-center">
+              <p className="text-sm leading-relaxed text-sage/80">
+                {plansPage.underCards[0]}
+              </p>
+              <p className="mt-3 font-medium text-cream">
+                {plansPage.underCards[1]}
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-sage/80">
+                {plansPage.underCards[2]}
+              </p>
+            </div>
             <p className="mt-8 text-center">
               <Link href="/#contact" className="btn-primary">
                 Request a Front Porch Report
@@ -103,34 +209,25 @@ export default function PlansPage() {
           </Reveal>
 
           <div className="grid items-stretch gap-6 md:grid-cols-3">
-            {addOns.map((addOn, i) => (
-              <Reveal
-                key={addOn.name}
-                delay={(i as 0 | 1 | 2)}
-                className="plan-card glass relative flex flex-col rounded-2xl p-8"
-              >
-                <p className="mb-1 text-sm font-medium text-sage">
-                  {addOn.name}
-                </p>
-                <div className="mb-2 flex items-baseline gap-1.5">
-                  <span className="text-sm text-cream-dim">from</span>
-                  <span className="font-display text-4xl font-semibold text-cream">
-                    ${addOn.priceFrom}
-                  </span>
+            {addOns
+              .filter((addOn) => !addOn.secondary)
+              .map((addOn, i) => (
+                <AddOnCard
+                  key={addOn.name}
+                  addOn={addOn}
+                  delay={i as 0 | 1 | 2}
+                />
+              ))}
+          </div>
+
+          <div className="mt-6 grid items-stretch gap-6 md:grid-cols-3">
+            {addOns
+              .filter((addOn) => addOn.secondary)
+              .map((addOn) => (
+                <div key={addOn.name} className="md:col-start-2">
+                  <AddOnCard addOn={addOn} delay={0} />
                 </div>
-                <p className="mb-7 text-sm leading-relaxed text-cream-dim">
-                  {addOn.blurb}
-                </p>
-                <ul className="check-list mb-6 flex-grow space-y-3 text-sm leading-relaxed text-cream-muted">
-                  {addOn.features.map((f) => (
-                    <li key={f}>{f}</li>
-                  ))}
-                </ul>
-                <p className="text-sm leading-relaxed text-sage/80">
-                  {addOn.after}
-                </p>
-              </Reveal>
-            ))}
+              ))}
           </div>
 
           <Reveal>

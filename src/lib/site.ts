@@ -146,8 +146,11 @@ export const plansPage = {
   heading: "What each month looks like",
   intro:
     "Every plan starts with a free Front Porch walk. We take a slow look at how your shop shows up online and write down what a neighbor would notice. If you'd like us to keep it tended after that, here's what we do each month.",
-  underCards:
-    "Start with a free Front Porch walk. If you want us to keep tending after that, your $149 setup counts toward your first month.",
+  underCards: [
+    "Start with a free Front Porch walk.",
+    "Up to 3 porch fixes, done for $149 flat.",
+    "Start with the $149 fix sprint. If you start Monthly Care within 30 days of when we deliver the sprint, your first month of Basic Care is on us (or $149 off Month 1 of Standard or Premium).",
+  ],
   addOnsHeading: "Add-ons",
   addOnsIntro: "One-time help, no plan needed.",
   addOnsUnder:
@@ -164,7 +167,8 @@ export const plans = [
     features: [
       "We keep your hours, phone, and address right on Google.",
       "We add new photos and a post when something real happens, whether you tell us or we spot it.",
-      "Each month you get a short note, in plain words, on what we checked and what we changed.",
+      "Review-Request Kit: When we start, we make you a kit for your shop with ready-to-send text and email messages, your direct Google review link, a printable QR card, three reply templates, and a one-page guide. Each month, we send you draft replies to new reviews on your Google listing.",
+      "Monthly Watch Report: Each month, we send you a one-page sheet, in plain words, showing what we checked, what we fixed, and what we caught.",
     ],
   },
   {
@@ -186,24 +190,39 @@ export const plans = [
     features: [
       "Everything in Standard Care.",
       "Text our line anytime, and we'll reply the same business day.",
-      "Once a quarter, we take a real look at what's working. Your pick: a half-hour call, or a one-page sheet you can read on a break. We'll send you a copy.",
-      "Each month, we tell you about one thing we caught before you did, and what we did about it, like a stranger's edit that changed your hours on Google, a second listing for your shop that shouldn't be there, or a new review worth a reply.",
+      "Once a quarter, we take a real look at what's working and send you a short written review you can read on a break.",
+      "In your Monthly Watch Report, we include one thing we caught before you did, and what we did about it, like a stranger's edit that changed your hours on your Google listing, a second listing for your shop that shouldn't be there, or a new review worth a reply.",
     ],
   },
 ] as const;
 
-export const addOns = [
+export type AddOn = {
+  name: string;
+  blurb: string;
+  features: readonly string[];
+  after?: string | readonly string[];
+  priceFrom?: number;
+  price?: number;
+  priceCaption?: string;
+  priceAsk?: boolean;
+  secondary?: boolean;
+};
+
+export const addOns: readonly AddOn[] = [
   {
-    name: "First cleanup",
-    priceFrom: 149,
-    blurb: "One afternoon spent getting the basics right.",
+    name: "Fix sprint",
+    price: 149,
+    priceCaption: "flat, one time",
+    blurb: "Up to 3 porch fixes, done for $149 flat.",
     features: [
-      "We fix your hours, phone, and address on Google, and help you claim your listing if it isn't yet.",
-      "We clear up the obvious leftovers from your Front Porch walk.",
-      "We take down wrong or dated photos you've posted, and flag the rest to Google.",
+      "We agree with you by email on up to three fixes from your free Front Porch walk, then we take care of them within a week once we have access.",
+      "That could mean correcting the hours, phone, or address on your Google listing, helping you claim the listing, or sorting out wrong or dated photos. We take down photos you've posted yourself and flag other photos to Google.",
+      "This is a one-time job. You don't need a monthly plan.",
     ],
-    after:
-      "Bigger messes get quoted before we start. If you start a plan, the $149 counts toward your first month, so nobody pays twice.",
+    after: [
+      "Need more than three fixes? We'll quote the bigger job before we start.",
+      "Start with the $149 fix sprint. If you start Monthly Care within 30 days of when we deliver the sprint, your first month of Basic Care is on us (or $149 off Month 1 of Standard or Premium).",
+    ],
   },
   {
     name: "Photo tune-up",
@@ -231,7 +250,18 @@ export const addOns = [
     after:
       "It's for shops not on a plan, or for anyone who wants one more post than their plan covers. It's a one-time pass, not another subscription.",
   },
-] as const;
+  {
+    name: "Mini site refresh",
+    priceAsk: true,
+    secondary: true,
+    blurb: "A small refresh for a website you already have.",
+    features: [
+      "We start with a 5-minute check of where your site is hosted, then send you a quote.",
+      "You need working login access to your host/CMS before we can start.",
+      "This doesn't include rebuilding an online store or a booking system.",
+    ],
+  },
+];
 
 export const quotes = [
   {
