@@ -115,7 +115,7 @@ export function Contact() {
                   </svg>
                 </div>
                 <h4 className="font-display mb-2 text-xl font-semibold text-cream">
-                  Got it — we&apos;re on it.
+                  Got it. We&apos;re on it.
                 </h4>
                 <p className="mb-6 max-w-md text-sm leading-relaxed text-cream-dim">
                   Thanks for reaching out. Here&apos;s exactly what happens
